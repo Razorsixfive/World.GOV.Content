@@ -1,0 +1,4 @@
+.artifacts/
+*.tmp
+*.lock
+.env*
