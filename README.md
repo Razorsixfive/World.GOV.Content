@@ -20,3 +20,9 @@ Keep an independent reviewed digest and immutable copy of each version. For reco
 VERSION uses independent major.minor.patch numbers. Increment major for a new compatibility contract, minor for editorial additions and patch for corrections. A new version needs new review even when the schema stays unchanged. Preserve exact bytes across checkout. No release or remote has been approved.
 
 Revision 6.20 keeps research packs in World.GOV.Experiments. They cannot enter this editorial tree, source registry, evidence review or historical pack selection. Select a compatible static research preview separately in the engine. A fictional audit or vote has no authority over historical claims.
+
+## Revision 6.21 interoperability
+
+The reviewed engine can select this v1 candidate through its development plan and old.lock without installing the Laboratory. Use the engine guide under docs/development.md, section Ecosystem rehearsal. Validate the original eleven files and descriptor before resolving. Reject a changed lock. Keep the candidate version independent of engine and study versions. A documentation edit still changes the whole checkout identity.
+
+Studio exports for worldgov.de must be inspected against the same publication, profile and lock. Check for duplicate sources, original titles, precise passages and reuse rights. Review history, translation, satire and developer changes independently. Preserve the prior pack and issue a new version only after editorial review. Keep journals, account IDs, award records and experimental results outside this tree.
