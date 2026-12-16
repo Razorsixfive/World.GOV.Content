@@ -18,3 +18,5 @@ Revision 6.19 runs fictional council studies in World.GOV.Experiments. Keep extr
 Keep an independent reviewed digest and immutable copy of each version. For recovery deselect both options and validate the original engine. Restore the selected version into a fresh directory, verify its digest and compare local exports before reselecting it. Never overwrite the only copy. Historical rehearsals pin the entire original tree including this README. Use the specified commit for those checks.
 
 VERSION uses independent major.minor.patch numbers. Increment major for a new compatibility contract, minor for editorial additions and patch for corrections. A new version needs new review even when the schema stays unchanged. Preserve exact bytes across checkout. No release or remote has been approved.
+
+Revision 6.20 keeps research packs in World.GOV.Experiments. They cannot enter this editorial tree, source registry, evidence review or historical pack selection. Select a compatible static research preview separately in the engine. A fictional audit or vote has no authority over historical claims.
