@@ -4,12 +4,14 @@ Independent editorial candidate 1.0.0. This local review copy preserves eleven f
 
 ## Offline development and recovery
 
-Use a reviewed World.GOV Revision 6.2 build with country, incident, source registry, periods and postmortem schemas v1. From the engine checkout with SDK 10 and cached packages run the following after building Release.
+Use a separately reviewed World.GOV engine supporting editorial-v1 and this candidate's v1 records. Revision 6.16 retains the direct selection below alongside offline packs and locked profiles. From the engine checkout with .NET 10 and cached packages, build Release and run the following.
 
 ```sh
 dotnet run --project src/World.GOV.Cli -c Release --no-build -- validate --content-root ../World.GOV.Content --content-sha256 f19b46497ef6797d231ebc701946ad8cabba1bd410a70987a848d87666e384e4
 ```
 
-The engine ADR 032 describes the digest and comparison procedure. Paths can be absolute. Keep an independent reviewed digest and immutable copy of each version. For recovery deselect both options and validate the original engine. Restore the selected version into a fresh directory, verify its digest and compare local exports before reselecting it. Never overwrite the only copy.
+The engine ADR 032 describes the digest and comparison procedure. Paths can be absolute. For pack installation and dependency resolution follow the engine's `docs/development.md`. A proposal from Content Studio or MCP remains a draft until independent review. This repository supplies data only. The optional Experiments laboratory remains planned.
+
+Keep an independent reviewed digest and immutable copy of each version. For recovery deselect both options and validate the original engine. Restore the selected version into a fresh directory, verify its digest and compare local exports before reselecting it. Never overwrite the only copy. Historical rehearsals pin the entire original tree including this README. Use the specified commit for those checks.
 
 VERSION uses independent major.minor.patch numbers. Increment major for a new compatibility contract, minor for editorial additions and patch for corrections. A new version needs new review even when the schema stays unchanged. Preserve exact bytes across checkout. No release or remote has been approved.
