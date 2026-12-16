@@ -9,7 +9,8 @@ Use a separately reviewed World.GOV engine supporting editorial-v1 and this cand
 ```sh
 dotnet run --project src/World.GOV.Cli -c Release --no-build -- validate --content-root ../World.GOV.Content --content-sha256 f19b46497ef6797d231ebc701946ad8cabba1bd410a70987a848d87666e384e4
 ```
-
+ 
+ 
 The engine ADR 032 describes the digest and comparison procedure. Paths can be absolute. For pack installation and dependency resolution follow the engine's `docs/development.md`. A proposal from Content Studio or MCP remains a draft until independent review. This repository supplies data only.
 
 Revision 6.19 runs fictional council studies in World.GOV.Experiments. Keep extra ministries in disposable simulation copies outside this checkout. Ballots, reward scores, model fingerprints and audit results have no historical or contributor authority. A matching editorial digest establishes input compatibility only. Keep the pending German proposals separate.
