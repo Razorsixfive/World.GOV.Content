@@ -26,3 +26,9 @@ Revision 6.20 keeps research packs in World.GOV.Experiments. They cannot enter t
 The reviewed engine can select this v1 candidate through its development plan and old.lock without installing the Laboratory. Use the engine guide under docs/development.md, section Ecosystem rehearsal. Validate the original eleven files and descriptor before resolving. Reject a changed lock. Keep the candidate version independent of engine and study versions. A documentation edit still changes the whole checkout identity.
 
 Studio exports for worldgov.de must be inspected against the same publication, profile and lock. Check for duplicate sources, original titles, precise passages and reuse rights. Review history, translation, satire and developer changes independently. Preserve the prior pack and issue a new version only after editorial review. Keep journals, account IDs, award records and experimental results outside this tree.
+
+## Revision 6.22 review
+
+This is the optional editorial input for World.GOV, independent of the fictional ledger and Laboratory. Use Community → Content Studio on the local portal to draft a change. The suggested ID grants no reservation. Check the submitted publication, lock, owner, original source, rights and uncertainty before incorporating any change. Never apply a proposal directly from the browser.
+
+The engine guide in docs/development.md lists the explicit development plan and descriptor. Use the retained reviewed tree for migration rehearsal. Removing the selection restores the reference catalog. No production cutover or new German relationships have been approved.
