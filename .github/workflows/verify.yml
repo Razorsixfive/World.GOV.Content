@@ -17,7 +17,7 @@ jobs:
           persist-credentials: false
           path: engine
           repository: Razorsixfive/World.GOV
-          ref: f45c9956cb35e5932258e64b6100800d091a6cd3
+          ref: 580a9af603e27126b0be1404643a2b6e8e70ac50
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
@@ -31,6 +31,6 @@ jobs:
           dotnet-version: 10.0.x
       - run: dotnet build World.GOV.sln -c Release
         working-directory: engine
-      - name: Validate combined candidate (requires reviewed 6.24 engine pin before merge)
+      - name: Validate combined DK and DE candidate 2.0.0
         working-directory: engine
         run: dotnet src/World.GOV.Cli/bin/Release/net10.0/World.GOV.Cli.dll validate --content-root ../candidate --content-sha256 2314fa67e6476b3ec78ebe706768b2f7dd24dea128d66ea76657c8a0937fcb65

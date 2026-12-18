@@ -12,7 +12,7 @@ dotnet run --project src/World.GOV.Cli -c Release --no-build -- validate --conte
 python -B scripts/rehearse_ecosystem.py ../World.GOV.Content ../World.GOV.Experiments/research/council-1.0.0.json --expanded
 ~~~
 
-Expect two countries, 42 incidents and 51 sources. Use --lf on the Git LF engine. See CONTRIBUTING.md for the evidence index. Decision withheld for independent review. The workflow pin must advance to an immutable reviewed 6.24 engine before merge. The current 6.23 reader rejects this expansion by design. Preserve older pins for recovery.
+Expect two countries, 42 incidents and 51 sources. Use --lf on the Git LF engine. See CONTRIBUTING.md for the evidence index. Decision withheld for independent review. The workflow checks only VERSION and countries against World.GOV 580a9af603e27126b0be1404643a2b6e8e70ac50. The 6.23 reader rejected the 2.0.0 layout in [run 50253104202](https://github.com/Razorsixfive/World.GOV.Content/actions/runs/50253104202). Preserve the earlier pins for recovery and require a fresh hosted check of the corrected workflow.
 
 ## Archived instructions for 1.0.0 · Revision 6.23
 
