@@ -1,0 +1,36 @@
+name: Validate editorial data
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          path: engine
+          repository: Razorsixfive/World.GOV
+          ref: 1456d7ea4e5bb7dd481b56953bd80ddd524a88eb
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          path: candidate
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /VERSION
+            /countries/
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet build World.GOV.sln -c Release
+        working-directory: engine
+      - name: Validate reviewed German inventory with trusted engine
+        working-directory: engine
+        run: dotnet src/World.GOV.Cli/bin/Release/net10.0/World.GOV.Cli.dll validate --content-root ../candidate --content-sha256 f19b46497ef6797d231ebc701946ad8cabba1bd410a70987a848d87666e384e4
