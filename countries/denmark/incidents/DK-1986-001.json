@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1986-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1986,
+    "month": 2,
+    "day": 27,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1986-02-27"
+  },
+  "category": "Political",
+  "title": "An advisory vote on the Single European Act",
+  "historical": {
+    "summary": "A majority backed the Single European Act in an advisory vote. The Folketing approved Danish accession to the package.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1986-001 / 1986-02-27",
+  "translations": {
+    "da-DK": {
+      "title": "Vejledende afstemning om EF-pakken",
+      "category": "Politik",
+      "historicalSummary": "Et flertal støttede EF-pakken ved en vejledende afstemning. Folketinget vedtog Danmarks tiltrædelse.",
+      "relationLabels": {
+        "DK-1992-001": "Nej til Maastrichttraktaten"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1986-001",
+      "incidentId": "DK-1986-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-101 · Advice received. Please use the other stamp to make a decision.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1986-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-101 · Råd modtaget. Brug venligst det andet stempel til at træffe en beslutning."
+      }
+    }
+  ],
+  "tags": [
+    "Folketing",
+    "GOV-DK-101"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1992-001",
+      "type": "Related",
+      "label": "Maastricht falls short"
+    }
+  ]
+}

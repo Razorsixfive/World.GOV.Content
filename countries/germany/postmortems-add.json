@@ -1,0 +1,146 @@
+[
+  {
+    "id": "DE-PM-DMARK",
+    "title": "From signature to payment / Fra underskrift til betaling",
+    "kind": "Successful change",
+    "incidentId": "DE-1990-005",
+    "place": "Germany / Tyskland",
+    "period": "1990",
+    "reviewReference": "World.GOV.Content 2.0.0 / DE-1990-005",
+    "summary": {
+      "attribution": "Deutscher Bundestag",
+      "evidence": {
+        "summary": "Monetary, economic and social union took effect. The Deutsche Mark became an official means of payment in the GDR. / Valutaunionen og den økonomiske og sociale union trådte i kraft. D-marken blev officielt betalingsmiddel i DDR.",
+        "evidenceStatus": "Documented",
+        "sources": [
+          "SRC-DE-100"
+        ]
+      }
+    },
+    "context": {
+      "attribution": "Deutscher Bundestag",
+      "evidence": {
+        "summary": "Finance ministers Theo Waigel and Walter Romberg signed the treaty on monetary, economic and social union between the two German states. / Finansministrene Theo Waigel og Walter Romberg underskrev traktaten om valutaunion samt økonomisk og social union mellem de to tyske stater.",
+        "evidenceStatus": "Documented",
+        "sources": [
+          "SRC-DE-100"
+        ]
+      }
+    },
+    "timeline": [
+      {
+        "date": {
+          "startYear": 1990,
+          "month": 5,
+          "day": 18,
+          "endYear": null,
+          "precision": "day",
+          "calendar": "gregorian",
+          "circa": false,
+          "displayText": "1990-05-18"
+        },
+        "claim": {
+          "attribution": "Deutscher Bundestag",
+          "evidence": {
+            "summary": "Finance ministers Theo Waigel and Walter Romberg signed the treaty on monetary, economic and social union between the two German states. / Finansministrene Theo Waigel og Walter Romberg underskrev traktaten om valutaunion samt økonomisk og social union mellem de to tyske stater.",
+            "evidenceStatus": "Documented",
+            "sources": [
+              "SRC-DE-100"
+            ]
+          }
+        },
+        "incidentId": "DE-1990-004"
+      },
+      {
+        "date": {
+          "startYear": 1990,
+          "month": 7,
+          "day": 1,
+          "endYear": null,
+          "precision": "day",
+          "calendar": "gregorian",
+          "circa": false,
+          "displayText": "1990-07-01"
+        },
+        "claim": {
+          "attribution": "Deutscher Bundestag",
+          "evidence": {
+            "summary": "Monetary, economic and social union took effect. The Deutsche Mark became an official means of payment in the GDR. / Valutaunionen og den økonomiske og sociale union trådte i kraft. D-marken blev officielt betalingsmiddel i DDR.",
+            "evidenceStatus": "Documented",
+            "sources": [
+              "SRC-DE-100"
+            ]
+          }
+        },
+        "incidentId": "DE-1990-005"
+      }
+    ],
+    "sections": {
+      "factors": {
+        "claims": [],
+        "uncertainty": "Motives were not measured. / Motiver blev ikke målt."
+      },
+      "interpretations": {
+        "claims": [],
+        "uncertainty": "No competing accounts assessed. / Ingen alternative forklaringer vurderet."
+      },
+      "impact": {
+        "claims": [],
+        "uncertainty": "Long-term effects unknown. / Langtidsvirkninger ukendte."
+      },
+      "responses": {
+        "claims": [
+          {
+            "attribution": "Deutscher Bundestag",
+            "evidence": {
+              "summary": "Monetary, economic and social union took effect. The Deutsche Mark became an official means of payment in the GDR. / Valutaunionen og den økonomiske og sociale union trådte i kraft. D-marken blev officielt betalingsmiddel i DDR.",
+              "evidenceStatus": "Documented",
+              "sources": [
+                "SRC-DE-100"
+              ]
+            }
+          }
+        ]
+      },
+      "corrections": {
+        "claims": [],
+        "uncertainty": "No error established. / Ingen fejl påvist."
+      },
+      "outcomes": {
+        "claims": [
+          {
+            "attribution": "Deutscher Bundestag",
+            "evidence": {
+              "summary": "Monetary, economic and social union took effect. The Deutsche Mark became an official means of payment in the GDR. / Valutaunionen og den økonomiske og sociale union trådte i kraft. D-marken blev officielt betalingsmiddel i DDR.",
+              "evidenceStatus": "Documented",
+              "sources": [
+                "SRC-DE-100"
+              ]
+            }
+          }
+        ]
+      },
+      "recurrence": {
+        "claims": [],
+        "uncertainty": "Two milestones only. / Kun to milepæle."
+      },
+      "lessons": {
+        "claims": [
+          {
+            "attribution": "World.GOV",
+            "evidence": {
+              "summary": "Keep the effective date beside the signature date. / Gem ikrafttrædelsesdatoen sammen med underskriftsdatoen.",
+              "sources": [
+                "SRC-DE-100"
+              ],
+              "evidenceStatus": "Interpretive",
+              "uncertainty": "Editorial inference only. / Redaktionel fortolkning."
+            }
+          }
+        ]
+      }
+    },
+    "relatedNodes": [],
+    "relationshipIds": []
+  }
+]

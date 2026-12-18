@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-2022-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 2022,
+    "month": 6,
+    "day": 1,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "2022-06-01"
+  },
+  "category": "Political",
+  "title": "Voters remove the defence opt-out",
+  "historical": {
+    "summary": "With 1,848,242 votes in favour and 915,717 against, the referendum approved abolition of the Danish defence opt-out.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-2022-001 / 2022-06-01",
+  "translations": {
+    "da-DK": {
+      "title": "Vælgerne afskaffer forsvarsforbeholdet",
+      "category": "Politik",
+      "historicalSummary": "Med 1.848.242 ja og 915.717 nej godkendte vælgerne afskaffelsen af det danske forsvarsforbehold.",
+      "relationLabels": {
+        "DK-2015-001": "Retsforbeholdet består"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-2022-001",
+      "incidentId": "DK-2022-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-105 · One exception has been deleted. Please retain the exceptions register for all remaining exceptions.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2022-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-105 · Én undtagelse er slettet. Gem venligst undtagelsesregistret til de resterende undtagelser."
+      }
+    }
+  ],
+  "tags": [
+    "Folketing",
+    "GOV-DK-105"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-2015-001",
+      "type": "Related",
+      "label": "The justice opt-out stays"
+    }
+  ]
+}

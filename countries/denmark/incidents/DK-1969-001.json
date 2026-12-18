@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1969-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1969,
+    "month": 6,
+    "day": 24,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1969-06-24"
+  },
+  "category": "Political",
+  "title": "Voting at eighteen rejected",
+  "historical": {
+    "summary": "Voters rejected a proposal to lower the voting age for the Folketing from 21 to 18. The age remained 21.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1969-001 / 1969-06-24",
+  "translations": {
+    "da-DK": {
+      "title": "Nej til valgret som 18-årig",
+      "category": "Politik",
+      "historicalSummary": "Vælgerne afviste at sænke valgretsalderen til Folketinget fra 21 til 18 år. Grænsen blev på 21 år.",
+      "relationLabels": {
+        "DK-1978-001": "Valgretsalderen sænkes til 18 år"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1969-001",
+      "incidentId": "DK-1969-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-102 · Applicants may appeal the age requirement by waiting three years.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1969-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-102 · Ansøgere kan klage over alderskravet ved at vente tre år."
+      }
+    }
+  ],
+  "tags": [
+    "Folketing",
+    "GOV-DK-102"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1978-001",
+      "type": "Related",
+      "label": "Eighteen becomes the voting age"
+    }
+  ]
+}

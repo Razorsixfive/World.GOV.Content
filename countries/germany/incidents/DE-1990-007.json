@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1990-007",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1990,
+    "month": 8,
+    "day": 23,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1990-08-23"
+  },
+  "category": "Political",
+  "title": "Parliament sets the accession date",
+  "historical": {
+    "summary": "The Volkskammer voted for the GDR to join the Federal Republic on 3 October under Article 23 of the Basic Law.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1990-007 / 1990-08-23",
+  "translations": {
+    "da-DK": {
+      "title": "Parlamentet fastsætter datoen for tiltrædelse",
+      "category": "Politik",
+      "historicalSummary": "Folkekammeret besluttede, at DDR skulle tiltræde Forbundsrepublikken den 3. oktober efter grundlovens artikel 23.",
+      "relationLabels": {
+        "DE-1990-006": "Fem delstater på tegnebrættet"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1990-007",
+      "incidentId": "DE-1990-007",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-103 · The calendar has received a decision with two dates. Both will be kept pending an investigation.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1990-007 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-103 · Kalenderen har modtaget en beslutning med to datoer. Begge gemmes, mens sagen undersøges."
+      }
+    }
+  ],
+  "tags": [
+    "Germany",
+    "GOV-DE-103"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1990-006",
+      "type": "Related",
+      "label": "Five states on the drawing board"
+    }
+  ]
+}

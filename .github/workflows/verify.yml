@@ -17,7 +17,7 @@ jobs:
           persist-credentials: false
           path: engine
           repository: Razorsixfive/World.GOV
-          ref: 1456d7ea4e5bb7dd481b56953bd80ddd524a88eb
+          ref: f45c9956cb35e5932258e64b6100800d091a6cd3
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
@@ -31,6 +31,6 @@ jobs:
           dotnet-version: 10.0.x
       - run: dotnet build World.GOV.sln -c Release
         working-directory: engine
-      - name: Validate reviewed German inventory with trusted engine
+      - name: Validate combined candidate (requires reviewed 6.24 engine pin before merge)
         working-directory: engine
-        run: dotnet src/World.GOV.Cli/bin/Release/net10.0/World.GOV.Cli.dll validate --content-root ../candidate --content-sha256 f19b46497ef6797d231ebc701946ad8cabba1bd410a70987a848d87666e384e4
+        run: dotnet src/World.GOV.Cli/bin/Release/net10.0/World.GOV.Cli.dll validate --content-root ../candidate --content-sha256 2314fa67e6476b3ec78ebe706768b2f7dd24dea128d66ea76657c8a0937fcb65

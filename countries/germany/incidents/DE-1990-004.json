@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1990-004",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1990,
+    "month": 5,
+    "day": 18,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1990-05-18"
+  },
+  "category": "Political",
+  "title": "A treaty for monetary union",
+  "historical": {
+    "summary": "Finance ministers Theo Waigel and Walter Romberg signed the treaty on monetary, economic and social union between the two German states.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1990-004 / 1990-05-18",
+  "translations": {
+    "da-DK": {
+      "title": "En traktat om valutaunion",
+      "category": "Politik",
+      "historicalSummary": "Finansministrene Theo Waigel og Walter Romberg underskrev traktaten om valutaunion samt økonomisk og social union mellem de to tyske stater.",
+      "relationLabels": {
+        "DE-1990-005": "D-marken bliver betalingsmiddel i DDR"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1990-004",
+      "incidentId": "DE-1990-004",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-102 · The cashier declines to accept signatures as legal tender.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1990-004 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-102 · Kassereren afviser underskrifter som betalingsmiddel."
+      }
+    }
+  ],
+  "tags": [
+    "Germany",
+    "GOV-DE-102"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1990-005",
+      "type": "Related",
+      "label": "The D-Mark enters circulation in the GDR"
+    }
+  ]
+}

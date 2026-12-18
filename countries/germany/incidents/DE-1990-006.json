@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1990-006",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1990,
+    "month": 7,
+    "day": 22,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1990-07-22"
+  },
+  "category": "Political",
+  "title": "Five states on the drawing board",
+  "historical": {
+    "summary": "The Volkskammer passed legislation providing for the conversion of the GDR’s fourteen districts into five federal states upon unity.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1990-006 / 1990-07-22",
+  "translations": {
+    "da-DK": {
+      "title": "Fem delstater på tegnebrættet",
+      "category": "Politik",
+      "historicalSummary": "Folkekammeret vedtog en lov om at omdanne DDR’s fjorten distrikter til fem delstater ved genforeningen.",
+      "relationLabels": {
+        "DE-1990-007": "Parlamentet fastsætter datoen for tiltrædelse"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1990-006",
+      "incidentId": "DE-1990-006",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-103 · The map office needs five new drawers and fourteen forwarding addresses.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1990-006 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-103 · Kortkontoret mangler fem nye skuffer og fjorten adresser til eftersendelse."
+      }
+    }
+  ],
+  "tags": [
+    "Germany",
+    "GOV-DE-103"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1990-007",
+      "type": "Related",
+      "label": "Parliament sets the accession date"
+    }
+  ]
+}

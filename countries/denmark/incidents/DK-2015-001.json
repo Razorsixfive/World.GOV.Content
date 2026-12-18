@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-2015-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 2015,
+    "month": 12,
+    "day": 3,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "2015-12-03"
+  },
+  "category": "Political",
+  "title": "The justice opt-out stays",
+  "historical": {
+    "summary": "Voters rejected converting the Danish justice opt-out into an opt-in arrangement. The existing reservation remained in place.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-2015-001 / 2015-12-03",
+  "translations": {
+    "da-DK": {
+      "title": "Retsforbeholdet består",
+      "category": "Politik",
+      "historicalSummary": "Vælgerne afviste at omdanne retsforbeholdet til en tilvalgsordning. Det hidtidige forbehold bestod.",
+      "relationLabels": {
+        "DK-2022-001": "Vælgerne afskaffer forsvarsforbeholdet"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-2015-001",
+      "incidentId": "DK-2015-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-105 · The box for choosing which boxes to tick will remain unticked.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2015-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-105 · Feltet til valg af afkrydsningsfelter forbliver tomt."
+      }
+    }
+  ],
+  "tags": [
+    "Folketing",
+    "GOV-DK-105"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-2022-001",
+      "type": "Related",
+      "label": "Voters remove the defence opt-out"
+    }
+  ]
+}

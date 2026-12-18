@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1990-011",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1990,
+    "month": 12,
+    "day": 2,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1990-12-02"
+  },
+  "category": "Political",
+  "title": "The first all-German federal election after unity",
+  "historical": {
+    "summary": "Turnout was 77.8%. The five per cent threshold was applied separately in the eastern and western electoral areas.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1990-011 / 1990-12-02",
+  "translations": {
+    "da-DK": {
+      "title": "Det første fællestyske forbundsdagsvalg efter genforeningen",
+      "category": "Politik",
+      "historicalSummary": "Valgdeltagelsen var 77,8 %. Spærregrænsen på fem procent blev anvendt særskilt i det østlige og det vestlige valgområde.",
+      "relationLabels": {
+        "DE-1990-010": "Forbundsdagen mødes efter genforeningen"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1990-011",
+      "incidentId": "DE-1990-011",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-105 · One election, two threshold calculations. The calculator has applied for a deputy.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1990-011 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-105 · Ét valg, to beregninger af spærregrænsen. Lommeregneren har søgt om en stedfortræder."
+      }
+    }
+  ],
+  "tags": [
+    "Germany",
+    "GOV-DE-105"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1990-010",
+      "type": "Related",
+      "label": "The Bundestag meets after unity"
+    }
+  ]
+}

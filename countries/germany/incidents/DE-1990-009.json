@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1990-009",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1990,
+    "month": 9,
+    "day": 20,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1990-09-20"
+  },
+  "category": "Political",
+  "title": "Two parliaments approve one treaty",
+  "historical": {
+    "summary": "Both chambers reached the required two-thirds majority for the Unification Treaty. The Bundestag recorded 442 votes in favour and the Volkskammer 299.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1990-009 / 1990-09-20",
+  "translations": {
+    "da-DK": {
+      "title": "To parlamenter godkender én traktat",
+      "category": "Politik",
+      "historicalSummary": "Begge parlamenter opnåede det krævede flertal på to tredjedele for genforeningstraktaten. Der var 442 ja i Forbundsdagen og 299 i Folkekammeret.",
+      "relationLabels": {
+        "DE-1990-008": "Genforeningstraktaten underskrives"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1990-009",
+      "incidentId": "DE-1990-009",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-104 · The totals cannot be pooled. Accounting has reluctantly reopened the second ledger.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1990-009 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-104 · Tallene må ikke lægges sammen. Bogholderiet har modvilligt genåbnet den anden protokol."
+      }
+    }
+  ],
+  "tags": [
+    "Germany",
+    "GOV-DE-104"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1990-008",
+      "type": "Related",
+      "label": "The Unification Treaty is signed"
+    }
+  ]
+}

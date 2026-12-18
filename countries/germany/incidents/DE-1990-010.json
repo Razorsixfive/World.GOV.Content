@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1990-010",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1990,
+    "month": 10,
+    "day": 4,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1990-10-04"
+  },
+  "category": "Political",
+  "title": "The Bundestag meets after unity",
+  "historical": {
+    "summary": "At the Reichstag in Berlin, 144 former GDR deputies joined 519 West German members for the first sitting of the all-German Bundestag.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1990-010 / 1990-10-04",
+  "translations": {
+    "da-DK": {
+      "title": "Forbundsdagen mødes efter genforeningen",
+      "category": "Politik",
+      "historicalSummary": "I Rigsdagsbygningen i Berlin deltog 144 tidligere DDR-medlemmer sammen med 519 vesttyske medlemmer i den første samling i den fællestyske forbundsdag.",
+      "relationLabels": {
+        "DE-1990-011": "Det første fællestyske forbundsdagsvalg efter genforeningen"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1990-010",
+      "incidentId": "DE-1990-010",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-105 · The attendance sheet has acquired an annex larger than the stationery order allowed.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1990-010 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-105 · Fremmødelisten har fået et bilag, der er større end papirbevillingen tillod."
+      }
+    }
+  ],
+  "tags": [
+    "Germany",
+    "GOV-DE-105"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1990-011",
+      "type": "Related",
+      "label": "The first all-German federal election after unity"
+    }
+  ]
+}

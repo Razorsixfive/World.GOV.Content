@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-2009-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 2009,
+    "month": 6,
+    "day": 7,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "2009-06-07"
+  },
+  "category": "Political",
+  "title": "Firstborn regardless of sex",
+  "historical": {
+    "summary": "The referendum approved equal succession rights to the Danish throne. Birth order would determine priority regardless of sex.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-2009-001 / 2009-06-07",
+  "translations": {
+    "da-DK": {
+      "title": "Den førstefødte uanset køn",
+      "category": "Politik",
+      "historicalSummary": "Folkeafstemningen godkendte ligestilling i tronfølgen. Fødselsrækkefølgen skulle afgøre fortrinsretten uanset køn.",
+      "relationLabels": {
+        "DK-1939-001": "Et flertal uden grundlovsændring"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-2009-001",
+      "incidentId": "DK-2009-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-104 · The palace spreadsheet can finally sort on one column.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2009-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-104 · Slottets regneark kan endelig nøjes med at sortere efter én kolonne."
+      }
+    }
+  ],
+  "tags": [
+    "Folketing",
+    "GOV-DK-104"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1939-001",
+      "type": "Related",
+      "label": "A majority without a constitutional change"
+    }
+  ]
+}

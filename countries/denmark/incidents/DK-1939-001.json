@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1939-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1939,
+    "month": 5,
+    "day": 23,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1939-05-23"
+  },
+  "category": "Political",
+  "title": "A majority without a constitutional change",
+  "historical": {
+    "summary": "The draft constitution received 966,277 yes votes and 85,717 no votes. Only 44.5% of the electorate voted yes. The draft failed.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1939-001 / 1939-05-23",
+  "translations": {
+    "da-DK": {
+      "title": "Et flertal uden grundlovsændring",
+      "category": "Politik",
+      "historicalSummary": "Grundlovsforslaget fik 966.277 ja og 85.717 nej. Kun 44,5 % af de stemmeberettigede stemte ja. Forslaget faldt.",
+      "relationLabels": {
+        "DK-2009-001": "Den førstefødte uanset køn"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1939-001",
+      "incidentId": "DK-1939-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-101 · The Office of Percentages has requested a second column for the people who stayed home.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1939-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-101 · Procentkontoret beder om en ekstra kolonne til dem, der blev hjemme."
+      }
+    }
+  ],
+  "tags": [
+    "Folketing",
+    "GOV-DK-101"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-2009-001",
+      "type": "Related",
+      "label": "Firstborn regardless of sex"
+    }
+  ]
+}

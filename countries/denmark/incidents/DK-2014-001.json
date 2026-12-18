@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-2014-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 2014,
+    "month": 5,
+    "day": 25,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "2014-05-25"
+  },
+  "category": "Political",
+  "title": "A common patent court",
+  "historical": {
+    "summary": "Danish voters approved participation in the Unified Patent Court by 1,386,881 votes to 833,023.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-2014-001 / 2014-05-25",
+  "translations": {
+    "da-DK": {
+      "title": "En fælles patentdomstol",
+      "category": "Politik",
+      "historicalSummary": "Danskerne godkendte deltagelsen i Den Fælles Patentdomstol med 1.386.881 stemmer mod 833.023.",
+      "relationLabels": {
+        "DK-2015-001": "Retsforbeholdet består"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-2014-001",
+      "incidentId": "DK-2014-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-104 · Our application to patent the approval stamp has been sent to the wrong desk again.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2014-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-104 · Vores ansøgning om patent på godkendelsesstemplet er igen sendt til det forkerte kontor."
+      }
+    }
+  ],
+  "tags": [
+    "Folketing",
+    "GOV-DK-104"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-2015-001",
+      "type": "Related",
+      "label": "The justice opt-out stays"
+    }
+  ]
+}

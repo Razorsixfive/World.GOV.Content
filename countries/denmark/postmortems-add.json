@@ -1,0 +1,146 @@
+[
+  {
+    "id": "DK-PM-MAASTRICHT",
+    "title": "A revised ballot / Et ændret afstemningsgrundlag",
+    "kind": "Successful change",
+    "incidentId": "DK-1993-001",
+    "place": "Denmark / Danmark",
+    "period": "1992–1993",
+    "reviewReference": "World.GOV.Content 2.0.0 / DK-1993-001",
+    "summary": {
+      "attribution": "Folketingets Oplysning",
+      "evidence": {
+        "summary": "Voters approved accession to the Maastricht Treaty supplemented by the Edinburgh decision. The combined proposal received 1,930,391 yes votes. / Vælgerne godkendte tiltrædelsen af Maastrichttraktaten suppleret med Edinburghafgørelsen. Den samlede pakke fik 1.930.391 ja.",
+        "evidenceStatus": "Documented",
+        "sources": [
+          "SRC-DK-100"
+        ]
+      }
+    },
+    "context": {
+      "attribution": "Folketingets Oplysning",
+      "evidence": {
+        "summary": "No votes exceeded yes votes by 46,847. Denmark could not join the Maastricht Treaty on the terms put to voters. / Der var 46.847 flere nej end ja. Danmark kunne ikke tiltræde Maastrichttraktaten på de forelagte vilkår.",
+        "evidenceStatus": "Documented",
+        "sources": [
+          "SRC-DK-100"
+        ]
+      }
+    },
+    "timeline": [
+      {
+        "date": {
+          "startYear": 1992,
+          "month": 6,
+          "day": 2,
+          "endYear": null,
+          "precision": "day",
+          "calendar": "gregorian",
+          "circa": false,
+          "displayText": "1992-06-02"
+        },
+        "claim": {
+          "attribution": "Folketingets Oplysning",
+          "evidence": {
+            "summary": "No votes exceeded yes votes by 46,847. Denmark could not join the Maastricht Treaty on the terms put to voters. / Der var 46.847 flere nej end ja. Danmark kunne ikke tiltræde Maastrichttraktaten på de forelagte vilkår.",
+            "evidenceStatus": "Documented",
+            "sources": [
+              "SRC-DK-100"
+            ]
+          }
+        },
+        "incidentId": "DK-1992-001"
+      },
+      {
+        "date": {
+          "startYear": 1993,
+          "month": 5,
+          "day": 18,
+          "endYear": null,
+          "precision": "day",
+          "calendar": "gregorian",
+          "circa": false,
+          "displayText": "1993-05-18"
+        },
+        "claim": {
+          "attribution": "Folketingets Oplysning",
+          "evidence": {
+            "summary": "Voters approved accession to the Maastricht Treaty supplemented by the Edinburgh decision. The combined proposal received 1,930,391 yes votes. / Vælgerne godkendte tiltrædelsen af Maastrichttraktaten suppleret med Edinburghafgørelsen. Den samlede pakke fik 1.930.391 ja.",
+            "evidenceStatus": "Documented",
+            "sources": [
+              "SRC-DK-100"
+            ]
+          }
+        },
+        "incidentId": "DK-1993-001"
+      }
+    ],
+    "sections": {
+      "factors": {
+        "claims": [],
+        "uncertainty": "Motives were not measured. / Motiver blev ikke målt."
+      },
+      "interpretations": {
+        "claims": [],
+        "uncertainty": "No competing accounts assessed. / Ingen alternative forklaringer vurderet."
+      },
+      "impact": {
+        "claims": [],
+        "uncertainty": "Long-term effects unknown. / Langtidsvirkninger ukendte."
+      },
+      "responses": {
+        "claims": [
+          {
+            "attribution": "Folketingets Oplysning",
+            "evidence": {
+              "summary": "Voters approved accession to the Maastricht Treaty supplemented by the Edinburgh decision. The combined proposal received 1,930,391 yes votes. / Vælgerne godkendte tiltrædelsen af Maastrichttraktaten suppleret med Edinburghafgørelsen. Den samlede pakke fik 1.930.391 ja.",
+              "evidenceStatus": "Documented",
+              "sources": [
+                "SRC-DK-100"
+              ]
+            }
+          }
+        ]
+      },
+      "corrections": {
+        "claims": [],
+        "uncertainty": "No error established. / Ingen fejl påvist."
+      },
+      "outcomes": {
+        "claims": [
+          {
+            "attribution": "Folketingets Oplysning",
+            "evidence": {
+              "summary": "Voters approved accession to the Maastricht Treaty supplemented by the Edinburgh decision. The combined proposal received 1,930,391 yes votes. / Vælgerne godkendte tiltrædelsen af Maastrichttraktaten suppleret med Edinburghafgørelsen. Den samlede pakke fik 1.930.391 ja.",
+              "evidenceStatus": "Documented",
+              "sources": [
+                "SRC-DK-100"
+              ]
+            }
+          }
+        ]
+      },
+      "recurrence": {
+        "claims": [],
+        "uncertainty": "Two milestones only. / Kun to milepæle."
+      },
+      "lessons": {
+        "claims": [
+          {
+            "attribution": "World.GOV",
+            "evidence": {
+              "summary": "Archive the attachments with each question. / Arkivér bilagene sammen med hvert spørgsmål.",
+              "sources": [
+                "SRC-DK-100"
+              ],
+              "evidenceStatus": "Interpretive",
+              "uncertainty": "Editorial inference only. / Redaktionel fortolkning."
+            }
+          }
+        ]
+      }
+    },
+    "relatedNodes": [],
+    "relationshipIds": []
+  }
+]

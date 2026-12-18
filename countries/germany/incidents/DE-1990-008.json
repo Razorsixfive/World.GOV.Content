@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1990-008",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1990,
+    "month": 8,
+    "day": 31,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1990-08-31"
+  },
+  "category": "Political",
+  "title": "The Unification Treaty is signed",
+  "historical": {
+    "summary": "Negotiators Wolfgang Schäuble and Günther Krause signed the Unification Treaty. Parliamentary approval followed on 20 September.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1990-008 / 1990-08-31",
+  "translations": {
+    "da-DK": {
+      "title": "Genforeningstraktaten underskrives",
+      "category": "Politik",
+      "historicalSummary": "Forhandlerne Wolfgang Schäuble og Günther Krause underskrev genforeningstraktaten. Parlamenterne godkendte den den 20. september.",
+      "relationLabels": {
+        "DE-1990-009": "To parlamenter godkender én traktat"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1990-008",
+      "incidentId": "DE-1990-008",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-104 · The signature page has applied for promotion to the entire legislative process.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1990-008 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-104 · Underskriftssiden har søgt om forfremmelse til hele lovgivningsprocessen."
+      }
+    }
+  ],
+  "tags": [
+    "Germany",
+    "GOV-DE-104"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1990-009",
+      "type": "Related",
+      "label": "Two parliaments approve one treaty"
+    }
+  ]
+}

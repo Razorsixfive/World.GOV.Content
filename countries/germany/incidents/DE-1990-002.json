@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1990-002",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1990,
+    "month": 3,
+    "day": 18,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1990-03-18"
+  },
+  "category": "Political",
+  "title": "A free election for the Volkskammer",
+  "historical": {
+    "summary": "For the first time, voters in the GDR elected their parliament in a free, direct and secret ballot.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-101"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1990-002 / 1990-03-18",
+  "translations": {
+    "da-DK": {
+      "title": "Frit valg til Folkekammeret",
+      "category": "Politik",
+      "historicalSummary": "For første gang valgte vælgerne i DDR deres parlament ved et frit, direkte og hemmeligt valg.",
+      "relationLabels": {
+        "DE-1990-003": "Det nye kammer vælger sin formand"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1990-002",
+      "incidentId": "DE-1990-002",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-101 · The results form must now be printed with an empty space for the result.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1990-002 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-101 · Resultatblanketten skal nu trykkes med et tomt felt til resultatet."
+      }
+    }
+  ],
+  "tags": [
+    "Germany",
+    "GOV-DE-101"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1990-003",
+      "type": "Related",
+      "label": "The new chamber elects its president"
+    }
+  ]
+}

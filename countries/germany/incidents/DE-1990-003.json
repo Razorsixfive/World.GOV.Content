@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1990-003",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1990,
+    "month": 4,
+    "day": 5,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1990-04-05"
+  },
+  "category": "Political",
+  "title": "The new chamber elects its president",
+  "historical": {
+    "summary": "At its first sitting the newly elected Volkskammer chose Sabine Bergmann-Pohl. She was the first woman to preside over a GDR parliament.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-101"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1990-003 / 1990-04-05",
+  "translations": {
+    "da-DK": {
+      "title": "Det nye kammer vælger sin formand",
+      "category": "Politik",
+      "historicalSummary": "Ved sit første møde valgte det nye Folkekammer Sabine Bergmann-Pohl. Hun var den første kvinde i spidsen for et parlament i DDR.",
+      "relationLabels": {
+        "DE-1990-002": "Frit valg til Folkekammeret"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1990-003",
+      "incidentId": "DE-1990-003",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-101 · The seating plan has been returned for exceeding its authority to appoint a chair.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1990-003 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-101 · Bordplanen er sendt retur, fordi den overskred sin beføjelse til at udpege en formand."
+      }
+    }
+  ],
+  "tags": [
+    "Germany",
+    "GOV-DE-101"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1990-002",
+      "type": "Related",
+      "label": "A free election for the Volkskammer"
+    }
+  ]
+}

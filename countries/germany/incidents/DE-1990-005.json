@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1990-005",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1990,
+    "month": 7,
+    "day": 1,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1990-07-01"
+  },
+  "category": "Political",
+  "title": "The D-Mark enters circulation in the GDR",
+  "historical": {
+    "summary": "Monetary, economic and social union took effect. The Deutsche Mark became an official means of payment in the GDR.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1990-005 / 1990-07-01",
+  "translations": {
+    "da-DK": {
+      "title": "D-marken bliver betalingsmiddel i DDR",
+      "category": "Politik",
+      "historicalSummary": "Valutaunionen og den økonomiske og sociale union trådte i kraft. D-marken blev officielt betalingsmiddel i DDR.",
+      "relationLabels": {
+        "DE-1990-004": "En traktat om valutaunion"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1990-005",
+      "incidentId": "DE-1990-005",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-102 · The accounts office has changed its currency. Its rounding dispute survives intact.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1990-005 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-102 · Bogholderiet har skiftet valuta. Striden om afrunding består uændret."
+      }
+    }
+  ],
+  "tags": [
+    "Germany",
+    "GOV-DE-102"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1990-004",
+      "type": "Related",
+      "label": "A treaty for monetary union"
+    }
+  ]
+}

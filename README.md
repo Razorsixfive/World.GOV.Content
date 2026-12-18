@@ -1,6 +1,20 @@
 # World.GOV.Content
 
-## Ecosystem integration · Revision 6.23
+## Historical candidate 2.0.0 · Revision 6.24
+
+Develop new Danish and German historical records here. The engine retains the standalone reference and Denmark.NET. The eleven German base files from 0afc8ec14d5bb986e897b873a3519a2cbf30cdab remain byte-identical. The combined pack extends their virtual manifest and the engine's Danish manifest. No Danish manifest or executable travels with this pack. VERSION and countries contain 46 pinned files. The engine stores the detached descriptor, plan and platform locks under scripts/candidate624.
+
+From the trusted 6.24 engine root run
+
+~~~sh
+dotnet build World.GOV.sln -c Release
+dotnet run --project src/World.GOV.Cli -c Release --no-build -- validate --content-root ../World.GOV.Content --content-sha256 2314fa67e6476b3ec78ebe706768b2f7dd24dea128d66ea76657c8a0937fcb65
+python -B scripts/rehearse_ecosystem.py ../World.GOV.Content ../World.GOV.Experiments/research/council-1.0.0.json --expanded
+~~~
+
+Expect two countries, 42 incidents and 51 sources. Use --lf on the Git LF engine. See CONTRIBUTING.md for the evidence index. Decision withheld for independent review. The workflow pin must advance to an immutable reviewed 6.24 engine before merge. The current 6.23 reader rejects this expansion by design. Preserve older pins for recovery.
+
+## Archived instructions for 1.0.0 · Revision 6.23
 
 [World.GOV](https://github.com/Razorsixfive/World.GOV) owns the .NET runtime, CLI, schemas, MCP, validation and static portal. [World.GOV.Content](https://github.com/Razorsixfive/World.GOV.Content) owns editorial releases and inline historical translations. [World.GOV.Experiments](https://github.com/Razorsixfive/World.GOV.Experiments) owns optional Python studies and compact research candidates. Each versions independently. The engine includes a standalone catalog and requires neither sibling.
 

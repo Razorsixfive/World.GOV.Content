@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1993-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1993,
+    "month": 5,
+    "day": 18,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1993-05-18"
+  },
+  "category": "Political",
+  "title": "Maastricht with the Edinburgh decision",
+  "historical": {
+    "summary": "Voters approved accession to the Maastricht Treaty supplemented by the Edinburgh decision. The combined proposal received 1,930,391 yes votes.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1993-001 / 1993-05-18",
+  "translations": {
+    "da-DK": {
+      "title": "Maastricht med Edinburghafgørelsen",
+      "category": "Politik",
+      "historicalSummary": "Vælgerne godkendte tiltrædelsen af Maastrichttraktaten suppleret med Edinburghafgørelsen. Den samlede pakke fik 1.930.391 ja.",
+      "relationLabels": {
+        "DK-1992-001": "Nej til Maastrichttraktaten"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1993-001",
+      "incidentId": "DK-1993-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-103 · The attachment is now essential. A larger staple has been issued to every department.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1993-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-103 · Bilaget er nu afgørende. Alle afdelinger har fået udleveret en større hæfteklamme."
+      }
+    }
+  ],
+  "tags": [
+    "Folketing",
+    "GOV-DK-103"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1992-001",
+      "type": "Related",
+      "label": "Maastricht falls short"
+    }
+  ]
+}

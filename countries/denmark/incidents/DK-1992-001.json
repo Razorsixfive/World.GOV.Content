@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1992-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1992,
+    "month": 6,
+    "day": 2,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1992-06-02"
+  },
+  "category": "Political",
+  "title": "Maastricht falls short",
+  "historical": {
+    "summary": "No votes exceeded yes votes by 46,847. Denmark could not join the Maastricht Treaty on the terms put to voters.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-100"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1992-001 / 1992-06-02",
+  "translations": {
+    "da-DK": {
+      "title": "Nej til Maastrichttraktaten",
+      "category": "Politik",
+      "historicalSummary": "Der var 46.847 flere nej end ja. Danmark kunne ikke tiltræde Maastrichttraktaten på de forelagte vilkår.",
+      "relationLabels": {
+        "DK-1993-001": "Maastricht med Edinburghafgørelsen"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1992-001",
+      "incidentId": "DK-1992-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-103 · The treaty folder is closed. The stationery budget remains open for attachments.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1992-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-103 · Traktatmappen er lukket. Der er fortsat penge på papirkontoen til bilag."
+      }
+    }
+  ],
+  "tags": [
+    "Folketing",
+    "GOV-DK-103"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1993-001",
+      "type": "Related",
+      "label": "Maastricht with the Edinburgh decision"
+    }
+  ]
+}
