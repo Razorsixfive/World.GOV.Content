@@ -1,10 +1,31 @@
 # World.GOV.Content
 
-## Historical candidate 2.0.0 · Revision 6.24
+**The Ministry of Territorial Expansion accepts evidence in place of conquest.**
 
-Develop new Danish and German historical records here. The engine retains the standalone reference and Denmark.NET. The eleven German base files from 0afc8ec14d5bb986e897b873a3519a2cbf30cdab remain byte-identical. The combined pack extends their virtual manifest and the engine's Danish manifest. No Danish manifest or executable travels with this pack. VERSION and countries contain 46 pinned files. The engine stores the detached descriptor, plan and platform locks under scripts/candidate624.
+This is the editorial repository behind [World.GOV](https://razorsixfive.github.io/World.GOV/). Start with a single event and a source a reader can check. The record should still make sense if somebody removes every joke.
 
-From the trusted 6.24 engine root run
+## Follow one claim
+
+Take DK-1939-001. A majority of votes cast and a majority of eligible voters answer different questions. The [evidence index](CONTRIBUTING.md#evidence-index-for-200) identifies the referendum table, denominator and translation to check. Keep that distinction in both languages. Put the fictional administrative response in its own interpretation.
+
+| Contribution | Where it belongs |
+| --- | --- |
+| New sources, historical incidents and inline translations | This repository, with stable IDs and original source titles |
+| Administrative standards, relationships and postmortems | This repository, with a record of what is sourced, interpreted or fictional |
+| Navigation, website languages and schemas | [World.GOV](https://github.com/Razorsixfive/World.GOV) |
+| Trial data and policy comparisons | [Laboratory](https://github.com/Razorsixfive/World.GOV.Experiments) |
+
+## From a first source to a pull request
+
+1. Check existing IDs and [editorial policy](https://github.com/Razorsixfive/World.GOV/blob/main/docs/editorial-policy.md). Record the source title, URL, relevant passage, uncertainty and reuse terms.
+2. Use [Content Studio](https://github.com/Razorsixfive/World.GOV/blob/main/docs/content-studio.md). Create a data-only country or add only the new material for a bundled country. Keep the downloaded draft outside the pinned inventory.
+3. Validate with a separately trusted engine. Open a focused pull request for review with the proposed data, previous version, validation result and evidence. Keep unreviewed packages outside VERSION and countries. Request language and historical review separately. Follow [contribution and rights guidance](CONTRIBUTING.md) and [security guidance](SECURITY.md).
+
+## Inspect the candidate offline
+
+Package 2.0.0 preserves the eleven original German files and extends the German and Danish manifests in memory. The [engine](https://github.com/Razorsixfive/World.GOV) retains Denmark.NET and the offline references. VERSION and countries form the 46-file inventory. The trusted engine holds the detached descriptor, plan and platform locks.
+
+Run the first two commands from the trusted engine root. The optional third command also needs the compact research projection from the Experiments checkout. Add `--lf` for the Git LF engine.
 
 ~~~sh
 dotnet build World.GOV.sln -c Release
@@ -12,45 +33,10 @@ dotnet run --project src/World.GOV.Cli -c Release --no-build -- validate --conte
 python -B scripts/rehearse_ecosystem.py ../World.GOV.Content ../World.GOV.Experiments/research/council-1.0.0.json --expanded
 ~~~
 
-Expect two countries, 42 incidents and 51 sources. Use --lf on the Git LF engine. See CONTRIBUTING.md for the evidence index. Decision withheld for independent review. The workflow checks only VERSION and countries against World.GOV 580a9af603e27126b0be1404643a2b6e8e70ac50. The 6.23 reader rejected the 2.0.0 layout in [run 50253104202](https://github.com/Razorsixfive/World.GOV.Content/actions/runs/50253104202). Preserve the earlier pins for recovery and require a fresh hosted check of the corrected workflow.
+Expect two countries, 42 incidents and 51 sources. The validator checks identity and consistency. Independent review of authorship, rights, translations and source support remains open.
 
-## Archived instructions for 1.0.0 · Revision 6.23
+## Versions and recovery
 
-[World.GOV](https://github.com/Razorsixfive/World.GOV) owns the .NET runtime, CLI, schemas, MCP, validation and static portal. [World.GOV.Content](https://github.com/Razorsixfive/World.GOV.Content) owns editorial releases and inline historical translations. [World.GOV.Experiments](https://github.com/Razorsixfive/World.GOV.Experiments) owns optional Python studies and compact research candidates. Each versions independently. The engine includes a standalone catalog and requires neither sibling.
+Use major versions for compatibility changes, minor versions for additions and patches for corrections. A new inventory needs new review. The previous 1.0.0 German tree at `0afc8ec14d5bb986e897b873a3519a2cbf30cdab` uses digest `f19b46497ef6797d231ebc701946ad8cabba1bd410a70987a848d87666e384e4`. Historical rehearsals can include the original README. Restore the exact tree in isolation and use the matching plan and lock.
 
-Run the offline command below against a trusted engine. The read-only workflow checks the v1 German inventory with a pinned engine using only VERSION and countries. A new approved version needs a reviewed pin update. Preserve original source titles, factual uncertainty, record IDs, historical language fields and attribution. Follow [editorial review](CONTRIBUTING.md). A Studio proposal does not authorize edits or release.
-
-For interface text use only [World.GOV/locales](https://github.com/Razorsixfive/World.GOV/tree/main/locales) and its English keys. Submit proposals privately to the appropriate reviewer under the [contribution guide](CONTRIBUTING.md). Hosting enables neither public intake nor publication. The engine owner must review repository, commit, version, SHA-256, compatibility and rights, then authorize selection and delivery separately. See [release and withdrawal](https://github.com/Razorsixfive/World.GOV/blob/main/docs/ecosystem-release.md). Withdraw this slot alone, rebuild a fresh candidate and verify the prior bundle before any authorized restore. Preserve the other slot and government state.
-
-Independent editorial candidate 1.0.0. This repository preserves eleven files from World.GOV 8bc98e8f74fb6c8d588cc58b27562b0c5f4204b8 under countries/germany, including inline incident translations and the two descriptive standards. The engine retains the fallback and controls admission. Only the reviewed validation workflow may accompany the data. Keep installed dependencies, executable content, government configuration and Laboratory code outside the pack.
-
-## Offline development and recovery
-
-Use a separately reviewed World.GOV engine supporting editorial-v1 and this candidate's v1 records. Revision 6.16 retains the direct selection below alongside offline packs and locked profiles. From the engine checkout with .NET 10 and cached packages, build Release and run the following.
-
-```sh
-dotnet run --project src/World.GOV.Cli -c Release --no-build -- validate --content-root ../World.GOV.Content --content-sha256 f19b46497ef6797d231ebc701946ad8cabba1bd410a70987a848d87666e384e4
-```
- 
- 
-The engine ADR 032 describes the digest and comparison procedure. Paths can be absolute. For pack installation and dependency resolution follow the engine's `docs/development.md`. A proposal from Content Studio or MCP remains a draft until independent review. This repository supplies data only.
-
-Revision 6.19 runs fictional council studies in World.GOV.Experiments. Keep extra ministries in disposable simulation copies outside this checkout. Ballots, reward scores, model fingerprints and audit results have no historical or contributor authority. A matching editorial digest establishes input compatibility only. Keep the pending German proposals separate.
-
-Keep an independent reviewed digest and immutable copy of each version. For recovery deselect both options and validate the original engine. Restore the selected version into a fresh directory, verify its digest and compare local exports before reselecting it. Never overwrite the only copy. Historical rehearsals pin the entire original tree including this README. Use the specified commit for those checks.
-
-VERSION uses independent major.minor.patch numbers. Increment major for a new compatibility contract, minor for editorial additions and patch for corrections. A new version needs new review even when the schema stays unchanged. Preserve exact bytes across checkout. Hosting grants no editorial, submission or release approval.
-
-Revision 6.20 keeps research packs in World.GOV.Experiments. They cannot enter this editorial tree, source registry, evidence review or historical pack selection. Select a compatible static research preview separately in the engine. A fictional audit or vote has no authority over historical claims.
-
-## Revision 6.21 interoperability
-
-The reviewed engine can select this v1 candidate through its development plan and old.lock without installing the Laboratory. Use the engine guide under docs/development.md, section Ecosystem rehearsal. Validate the original eleven files and descriptor before resolving. Reject a changed lock. Keep the candidate version independent of engine and study versions. A documentation edit still changes the whole checkout identity.
-
-Studio exports for worldgov.de must be inspected against the same publication, profile and lock. Check for duplicate sources, original titles, precise passages and reuse rights. Review history, translation, satire and developer changes independently. Preserve the prior pack and issue a new version only after editorial review. Keep journals, account IDs, award records and experimental results outside this tree.
-
-## Revision 6.22 review
-
-This is the optional editorial input for World.GOV, independent of the fictional ledger and Laboratory. Use Community → Content Studio on the local portal to draft a change. The suggested ID grants no reservation. Check the submitted publication, lock, owner, original source, rights and uncertainty before incorporating any change. Never apply a proposal directly from the browser.
-
-The engine guide in docs/development.md lists the explicit development plan and descriptor. Use the retained reviewed tree for migration rehearsal. Removing the selection restores the reference catalog. No production cutover or new German relationships have been approved.
+Deselect the pack to return to the standalone catalog. Compare fresh exports before reselecting a version. Preserve the prior bundle, the independent research selection and current government state. See [release and withdrawal](https://github.com/Razorsixfive/World.GOV/blob/main/docs/ecosystem-release.md).
