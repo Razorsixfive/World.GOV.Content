@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1923-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1923,
+    "month": 11,
+    "day": 15,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1923-11-15"
+  },
+  "category": "Economic",
+  "title": "Rentenmark introduced amid hyperinflation",
+  "historical": {
+    "summary": "After the Mark had lost practical value during the 1923 hyperinflation, the German government established the Rentenbank and introduced Rentenmark notes in November 1923. A tightly limited issue and fiscal and monetary measures accompanied stabilization. The reform did not erase the severe losses already suffered by holders of Mark-denominated savings and wages.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-116"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1923-001 / 1923-11-15",
+  "translations": {
+    "da-DK": {
+      "title": "Rentenmark indføres under hyperinflationen",
+      "category": "Økonomi",
+      "historicalSummary": "Efter at marken havde mistet sin praktiske værdi under hyperinflationen i 1923, oprettede den tyske regering Rentenbank og indførte Rentenmark-sedler i november 1923. En stramt begrænset udstedelse blev ledsaget af finanspolitiske og pengepolitiske tiltag. Reformen fjernede ikke de store tab, som indehavere af opsparing og løn i mark allerede havde lidt."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1923-001",
+      "incidentId": "DE-1923-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-110 · Monetary recovery required a credible issuance limit after the unit had stopped functioning as a stable measure.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1923-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-110 · Pengepolitisk stabilisering krævede en troværdig udstedelsesgrænse, efter at valutaen var ophørt med at fungere som stabil målestok."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-110"
+  ],
+  "relations": []
+}

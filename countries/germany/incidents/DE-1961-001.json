@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1961-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1961,
+    "month": 8,
+    "day": 13,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1961-08-13"
+  },
+  "category": "Political",
+  "title": "Berlin Wall construction begins",
+  "historical": {
+    "summary": "East German authorities began sealing the border between East and West Berlin on 13 August 1961, beginning construction of the Berlin Wall. The barrier divided the city and restricted movement; people were killed while attempting to cross it over the following decades. It remained a central feature of divided Germany until the border opened in November 1989.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-119"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1961-001 / 1961-08-13",
+  "translations": {
+    "da-DK": {
+      "title": "Opførelsen af Berlinmuren begynder",
+      "category": "Politik",
+      "historicalSummary": "De østtyske myndigheder begyndte at afspærre grænsen mellem Øst- og Vestberlin den 13. august 1961 og indledte opførelsen af Berlinmuren. Afspærringen delte byen og begrænsede bevægelsesfriheden; mennesker blev dræbt under flugtforsøg i de følgende årtier. Muren forblev et centralt symbol på Tysklands deling, indtil grænsen blev åbnet i november 1989."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1961-001",
+      "incidentId": "DE-1961-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-111 · The border system imposed human costs that no administrative availability metric can represent.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1961-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-111 · Grænsesystemet påførte menneskelige omkostninger, som ingen måling af administrativ driftstid kan indfange."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-111"
+  ],
+  "relations": []
+}

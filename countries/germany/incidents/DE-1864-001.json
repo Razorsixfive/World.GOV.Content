@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1864-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1864,
+    "month": 10,
+    "day": 30,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1864-10-30"
+  },
+  "category": "Political",
+  "title": "Prussia and Austria receive the duchies",
+  "historical": {
+    "summary": "The Treaty of Vienna of 30 October 1864 required Denmark to renounce its rights over Schleswig, Holstein and Lauenburg in favor of Austria and Prussia. Prussia annexed Schleswig and Holstein after the 1866 Austro-Prussian War; these were actions of nineteenth-century powers, not modern Germany.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-108",
+      "SRC-DE-114"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1864-001 / 1864",
+  "translations": {
+    "da-DK": {
+      "title": "Preussen og Østrig overtager hertugdømmerne",
+      "category": "Politik",
+      "historicalSummary": "Wienfreden af 30. oktober 1864 pålagde Danmark at give afkald på sine rettigheder over Slesvig, Holsten og Lauenborg til fordel for Østrig og Preussen. Preussen annekterede Slesvig og Holsten efter den østrig-preussiske krig i 1866; det var handlinger udført af 1800-tallets magter, ikke det moderne Tyskland.",
+      "relationLabels": {
+        "DK-1864-001": "Danmark afstår hertugdømmerne efter krigen"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1864-001",
+      "incidentId": "DE-1864-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-107 · The successor-state attribution failed the historical identity check.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1864-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-107 · Efterfølgerstatens attribution bestod ikke identitetstjekket."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-107"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1864-001",
+      "type": "Related",
+      "label": "Denmark loses the duchies after the war"
+    }
+  ]
+}

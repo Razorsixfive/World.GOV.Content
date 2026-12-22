@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1917-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1917,
+    "month": 3,
+    "day": 31,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1917-03-31"
+  },
+  "category": "Political",
+  "title": "Transfer of the Danish West Indies",
+  "historical": {
+    "summary": "Denmark transferred the islands of St Thomas, St John and St Croix to the United States on 31 March 1917 under the sale agreement. The islands became the U.S. Virgin Islands. The transfer ended Denmark's colonial rule there; the island population had not voted in the Danish referendum that preceded it.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-113"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1917-001 / 1917-03-31",
+  "translations": {
+    "da-DK": {
+      "title": "Overdragelsen af Dansk Vestindien",
+      "category": "Politik",
+      "historicalSummary": "Danmark overdrog øerne Sankt Thomas, Sankt Jan og Sankt Croix til USA den 31. marts 1917 i henhold til salgsaftalen. Øerne blev til De Amerikanske Jomfruøer. Overdragelsen afsluttede Danmarks kolonistyre dér; øernes befolkning havde ikke stemt ved den danske folkeafstemning forud for den.",
+      "relationLabels": {
+        "DK-1916-001": "Den rådgivende folkeafstemning gik forud for overdragelsen"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1917-001",
+      "incidentId": "DK-1917-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-111 · The transfer date is clear in the record; that record cannot stand in for consent.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1917-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-111 · Overdragelsesdatoen står klart i registreringen; registreringen kan ikke træde i stedet for samtykke."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-111"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1916-001",
+      "type": "Related",
+      "label": "The advisory referendum preceded the transfer"
+    }
+  ]
+}

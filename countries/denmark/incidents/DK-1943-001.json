@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1943-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1943,
+    "month": 8,
+    "day": 29,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1943-08-29"
+  },
+  "category": "Political",
+  "title": "The Danish government resigns during the occupation",
+  "historical": {
+    "summary": "After German demands and unrest during the occupation, the Danish government resigned on 29 August 1943. German forces disarmed the Danish military, and the occupiers assumed more direct control. Denmark remained occupied until May 1945.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-103"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1943-001 / 1943-08-29",
+  "translations": {
+    "da-DK": {
+      "title": "Den danske regering træder tilbage under besættelsen",
+      "category": "Politik",
+      "historicalSummary": "Efter tyske krav og uro under besættelsen trådte den danske regering tilbage den 29. august 1943. Tyske styrker afvæbnede det danske militær, og besættelsesmagten overtog mere direkte kontrol. Danmark forblev besat indtil maj 1945."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1943-001",
+      "incidentId": "DK-1943-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "The continuity plan entered maintenance mode after its constitutional operators resigned.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1943-001 / fiction",
+      "translations": {
+        "da-DK": "Kontinuitetsplanen gik i vedligeholdelsestilstand, efter at dens forfatningsmæssige operatører trådte tilbage."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-112"
+  ]
+}

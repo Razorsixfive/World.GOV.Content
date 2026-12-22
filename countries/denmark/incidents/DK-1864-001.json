@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1864-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1864,
+    "month": 10,
+    "day": 30,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1864-10-30"
+  },
+  "category": "War",
+  "title": "Denmark loses the duchies after the war",
+  "historical": {
+    "summary": "After the Second Schleswig War, the Treaty of Vienna of 30 October 1864 required Denmark to renounce its rights over Schleswig, Holstein and Lauenburg in favor of Austria and Prussia. The treaty did not create modern Germany.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-108",
+      "SRC-DK-111"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1864-001 / 1864",
+  "translations": {
+    "da-DK": {
+      "title": "Danmark afstår hertugdømmerne efter krigen",
+      "category": "Militær",
+      "historicalSummary": "Efter den anden slesvigske krig pålagde Wienfreden af 30. oktober 1864 Danmark at give afkald på sine rettigheder over Slesvig, Holsten og Lauenborg til fordel for Østrig og Preussen. Traktaten skabte ikke det moderne Tyskland.",
+      "relationLabels": {
+        "DE-1864-001": "Preussen og Østrig overtager hertugdømmerne"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1864-001",
+      "incidentId": "DK-1864-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-109 · Territorial rollback required three signatories and a map appendix.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1864-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-109 · Territoriel tilbagerulning krævede tre underskrivere og et kortbilag."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-109"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1864-001",
+      "type": "Related",
+      "label": "Prussia and Austria receive the duchies"
+    }
+  ]
+}

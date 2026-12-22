@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1995-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1995,
+    "month": 3,
+    "day": 26,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1995-03-26"
+  },
+  "category": "Political",
+  "title": "Germany implements Schengen border changes",
+  "historical": {
+    "summary": "Germany was among the seven states that implemented the Schengen Convention’s removal of routine checks at internal borders from 26 March 1995. Denmark implemented Schengen later, in 2001.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-106",
+      "SRC-DE-113"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1995-001 / 1995",
+  "translations": {
+    "da-DK": {
+      "title": "Tyskland gennemfører Schengen-grænseændringer",
+      "category": "Internationalt",
+      "historicalSummary": "Tyskland var blandt de syv lande, der fra 26. marts 1995 gennemførte Schengenkonventionens afskaffelse af rutinekontrol ved de indre grænser. Danmark gennemførte Schengen senere, i 2001.",
+      "relationLabels": {
+        "DK-2001-001": "Danmark gennemfører Schengens grænseregler"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1995-001",
+      "incidentId": "DE-1995-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-112 · The border service changed from checking every request to trusting shared rules.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1995-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-112 · Grænsetjenesten gik fra at kontrollere hver anmodning til at stole på fælles regler."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-112"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-2001-001",
+      "type": "Related",
+      "label": "Denmark’s later Schengen implementation"
+    }
+  ]
+}

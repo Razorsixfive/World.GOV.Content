@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1945-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1945,
+    "month": 5,
+    "day": 5,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1945-05-05"
+  },
+  "category": "War",
+  "title": "German surrender ends occupation in Denmark",
+  "historical": {
+    "summary": "The German surrender in northwest Germany, the Netherlands and Denmark became effective on 5 May 1945. It ended German occupation in Denmark; the act was a military capitulation, not a bilateral peace treaty.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-104"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1945-001 / 1945",
+  "translations": {
+    "da-DK": {
+      "title": "Den tyske kapitulation afslutter besættelsen i Danmark",
+      "category": "Militær",
+      "historicalSummary": "Den tyske kapitulation i Nordvesttyskland, Nederlandene og Danmark trådte i kraft den 5. maj 1945. Den afsluttede den tyske besættelse af Danmark; der var tale om militær kapitulation, ikke en bilateral fredstraktat.",
+      "relationLabels": {
+        "DK-1945-001": "Den danske befrielseshistorik"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1945-001",
+      "incidentId": "DE-1945-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-110 · The operational endpoint arrived before the political cleanup.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1945-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-110 · Det operationelle slutpunkt kom før den politiske oprydning."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-110"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1945-001",
+      "type": "Related",
+      "label": "The Danish liberation record"
+    }
+  ]
+}

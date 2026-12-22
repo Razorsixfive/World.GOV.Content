@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1871-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1871,
+    "month": 5,
+    "day": 4,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1871-05-04"
+  },
+  "category": "Political",
+  "title": "The imperial constitution takes effect",
+  "historical": {
+    "summary": "The Constitution of the German Empire was signed on 16 April 1871 and entered into force on 4 May. It established a constitutional monarchy in which the Kaiser and monarchic executive held extensive powers.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-110"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1871-001 / 1871",
+  "translations": {
+    "da-DK": {
+      "title": "Kejserrigets forfatning træder i kraft",
+      "category": "Politik",
+      "historicalSummary": "Det tyske kejserriges forfatning blev underskrevet den 16. april 1871 og trådte i kraft den 4. maj. Den etablerede et konstitutionelt monarki, hvor kejseren og den monarkiske udøvende magt havde vidtgående beføjelser."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1871-001",
+      "incidentId": "DE-1871-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-106 · The new release shipped with parliament enabled and executive permissions broadly scoped.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1871-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-106 · Den nye version blev leveret med parlamentet aktiveret og brede beføjelser til den udøvende magt."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-106"
+  ]
+}

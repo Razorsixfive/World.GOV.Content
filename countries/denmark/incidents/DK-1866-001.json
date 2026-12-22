@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1866-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1866,
+    "month": 7,
+    "day": 28,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1866-07-28"
+  },
+  "category": "Political",
+  "title": "The revised constitution changes the Landsting",
+  "historical": {
+    "summary": "The revised constitution of 28 July 1866 retained much of the 1849 framework but changed the Landsting’s composition and election method, strengthening the influence of wealthier voters.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-101"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1866-001 / 1866",
+  "translations": {
+    "da-DK": {
+      "title": "Den reviderede grundlov ændrer Landstinget",
+      "category": "Politik",
+      "historicalSummary": "Den reviderede grundlov af 28. juli 1866 bevarede store dele af rammen fra 1849, men ændrede Landstingets sammensætning og valgmetode og styrkede velhavende vælgeres indflydelse."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1866-001",
+      "incidentId": "DK-1866-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-107 · The upgrade preserved most interfaces while restricting who could write to the upper chamber.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1866-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-107 · Opdateringen bevarede de fleste grænseflader, men begrænsede, hvem der kunne skrive til Landstinget."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-107"
+  ]
+}

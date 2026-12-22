@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-2001-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 2001,
+    "month": 3,
+    "day": 25,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "2001-03-25"
+  },
+  "category": "Political",
+  "title": "Denmark implements Schengen border changes",
+  "historical": {
+    "summary": "Denmark implemented the Schengen Convention’s provisions abolishing routine checks at internal borders on 25 March 2001. Germany had implemented them in 1995; the two countries therefore entered this operational phase at different times.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-107"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-2001-001 / 2001-03-25",
+  "translations": {
+    "da-DK": {
+      "title": "Danmark gennemfører Schengens grænseregler",
+      "category": "Internationalt",
+      "historicalSummary": "Danmark gennemførte Schengenkonventionens bestemmelser om afskaffelse af rutinekontrol ved de indre grænser den 25. marts 2001. Tyskland havde gennemført dem i 1995; landene indledte derfor denne operationelle fase på forskellige tidspunkter.",
+      "relationLabels": {
+        "DE-1995-001": "Tyskland gennemfører Schengen-grænseændringer"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-2001-001",
+      "incidentId": "DK-2001-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-111 · Shared border rules arrived after the local adapter completed its migration window.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2001-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-111 · Fælles grænseregler ankom, efter at den lokale adapter havde afsluttet sit migrationsvindue."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-111"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1995-001",
+      "type": "Related",
+      "label": "Germany’s earlier Schengen implementation"
+    }
+  ]
+}

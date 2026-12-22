@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1944-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1944,
+    "month": 6,
+    "day": 17,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1944-06-17"
+  },
+  "category": "Political",
+  "title": "Iceland establishes a republic and ends the union",
+  "historical": {
+    "summary": "After a referendum, Iceland proclaimed a republic on 17 June 1944, ending its union with Denmark under the shared monarch. Iceland's sovereign-state status had begun under the 1918 Act of Union.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-114"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1944-001 / 1944-06-17",
+  "translations": {
+    "da-DK": {
+      "title": "Island opretter en republik og afslutter unionen",
+      "category": "Politik",
+      "historicalSummary": "Efter en folkeafstemning udråbte Island republikken den 17. juni 1944 og afsluttede dermed unionen med Danmark under den fælles monark. Islands status som suveræn stat var begyndt med unionsloven fra 1918.",
+      "relationLabels": {
+        "DK-1918-001": "Den tidligere personalunion"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1944-001",
+      "incidentId": "DK-1944-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-112 · A constitutional dependency was retired through a local vote.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1944-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-112 · En forfatningsmæssig afhængighed blev afsluttet ved en lokal afstemning."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-112"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1918-001",
+      "type": "Related",
+      "label": "The earlier personal union arrangement"
+    }
+  ]
+}

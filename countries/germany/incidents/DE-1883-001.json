@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1883-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1883,
+    "month": null,
+    "day": null,
+    "endYear": null,
+    "precision": "year",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1883"
+  },
+  "category": "Political",
+  "title": "Sickness insurance becomes the first Bismarck social insurance law",
+  "historical": {
+    "summary": "The German Reich enacted compulsory sickness insurance for many industrial workers and lower-paid employees in 1883. It was the first of the Bismarck-era social insurance laws, with insurance administered through funds associated with occupations and localities. Coverage and eligibility were limited by the law's categories.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-117"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1883-001 / 1883",
+  "translations": {
+    "da-DK": {
+      "title": "Sygeforsikring bliver den første bismarckske socialforsikringslov",
+      "category": "Politik",
+      "historicalSummary": "Det Tyske Kejserrige vedtog i 1883 en lov om obligatorisk sygeforsikring for mange industriarbejdere og lavere lønnede ansatte. Det var den første af Bismarck-tidens socialforsikringslove, og forsikringen blev administreret gennem faglige og lokale kasser. Lovens kategorier begrænsede dækning og adgang."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1883-001",
+      "incidentId": "DE-1883-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-109 · A new national service relied on many existing occupational and local administrators, with eligibility rules baked into the interface.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1883-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-109 · En ny national ordning byggede på mange eksisterende faglige og lokale administratorer, mens adgangskravene var indlejret i systemet."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-109"
+  ],
+  "relations": []
+}

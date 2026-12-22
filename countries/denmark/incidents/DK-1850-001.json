@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1850-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1850,
+    "month": null,
+    "day": null,
+    "endYear": null,
+    "precision": "year",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1850"
+  },
+  "category": "War",
+  "title": "The Battle of Isted",
+  "historical": {
+    "summary": "Danish forces defeated Schleswig-Holstein insurgent forces at Isted on 25 July 1850. The battle was a major engagement in the First Schleswig War; it did not resolve the constitutional dispute over the duchies.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-109"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1850-001 / 1850",
+  "translations": {
+    "da-DK": {
+      "title": "Slaget ved Isted",
+      "category": "Militær",
+      "historicalSummary": "Danske styrker besejrede slesvig-holstenske oprørsstyrker ved Isted den 25. juli 1850. Slaget var et stort opgør i Treårskrigen, men løste ikke hertugdømmernes forfatningsstrid."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1850-001",
+      "incidentId": "DK-1850-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-108 · A battlefield result was filed as a permanent boundary decision.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1850-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-108 · Et slagmarksresultat blev registreret som en permanent grænseafgørelse."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-108"
+  ]
+}

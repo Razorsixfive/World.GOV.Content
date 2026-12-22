@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1848-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1848,
+    "month": 5,
+    "day": 18,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1848-05-18"
+  },
+  "category": "Political",
+  "title": "The Frankfurt Assembly addresses Schleswig-Holstein",
+  "historical": {
+    "summary": "The Frankfurt National Assembly met from 18 May 1848 to draft a German constitution. The Schleswig-Holstein conflict became part of the assembly’s debate over national membership and the borders of a proposed German state.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-108",
+      "SRC-DE-102"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1848-001 / 1848",
+  "translations": {
+    "da-DK": {
+      "title": "Frankfurtersamlingen behandler Slesvig-Holsten",
+      "category": "Politik",
+      "historicalSummary": "Frankfurtersamlingen mødtes fra 18. maj 1848 for at udarbejde en tysk forfatning. Konflikten om Slesvig-Holsten blev del af debatten om nationalt tilhørsforhold og grænserne for en foreslået tysk stat.",
+      "relationLabels": {
+        "DK-1848-001": "Oprøret i Slesvig-Holsten begynder"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1848-001",
+      "incidentId": "DE-1848-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-106 · The proposed state received a border ticket before its constitution shipped.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1848-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-106 · Den foreslåede stat fik en grænsesag, før forfatningen blev leveret."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-106"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1848-001",
+      "type": "Related",
+      "label": "The Schleswig-Holstein uprising begins"
+    }
+  ]
+}

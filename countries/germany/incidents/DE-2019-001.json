@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-2019-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 2019,
+    "month": 1,
+    "day": 31,
+    "endYear": 2020,
+    "precision": "range",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "2019-01-31–2020-11-03"
+  },
+  "category": "Infrastructure",
+  "title": "German plan approval advances the Fehmarnbelt link",
+  "historical": {
+    "summary": "German plan approval for the Fehmarnbelt link was issued on 31 January 2019. The Federal Administrative Court dismissed appeals on 3 November 2020. The Danish 2015 Construction Act was a separate national authorization.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-107"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-2019-001 / 2019",
+  "translations": {
+    "da-DK": {
+      "title": "Tysk planlægningstilladelse fremmer Femern Bælt-forbindelsen",
+      "category": "Infrastruktur",
+      "historicalSummary": "Den tyske planlægningstilladelse for Femern Bælt-forbindelsen blev udstedt den 31. januar 2019. Forbundsforvaltningsdomstolen afviste klager den 3. november 2020. Den danske anlægslov fra 2015 var en særskilt national tilladelse.",
+      "relationLabels": {
+        "DK-2015-002": "Folketinget vedtager anlægslov for Femern Bælt"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-2019-001",
+      "incidentId": "DE-2019-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-111 · Review latency became a project dependency with its own docket.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-2019-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-111 · Sagsbehandlingstid blev en projektafhængighed med sin egen journal."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-111"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-2015-002",
+      "type": "Related",
+      "label": "The Folketing authorizes Fehmarnbelt construction"
+    }
+  ]
+}

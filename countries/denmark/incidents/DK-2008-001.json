@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-2008-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 2008,
+    "month": 9,
+    "day": 3,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "2008-09-03"
+  },
+  "category": "Infrastructure",
+  "title": "Denmark and Germany sign the Fehmarnbelt treaty",
+  "historical": {
+    "summary": "On 3 September 2008, Denmark and Germany signed a state treaty establishing the framework for a fixed Fehmarnbelt link. Each state retained responsibility for approvals and hinterland works in its territory.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-106"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-2008-001 / 2008",
+  "translations": {
+    "da-DK": {
+      "title": "Danmark og Tyskland underskriver Femern Bælt-traktaten",
+      "category": "Infrastruktur",
+      "historicalSummary": "Den 3. september 2008 underskrev Danmark og Tyskland en statstraktat om rammerne for en fast Femern Bælt-forbindelse. Hvert land beholdt ansvaret for godkendelser og landanlæg på eget territorium.",
+      "relationLabels": {
+        "DE-2008-001": "Tyskland og Danmark etablerer Femern Bælt-projektet"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-2008-001",
+      "incidentId": "DK-2008-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-113 · The cross-border project assigned each side its own dependency queue.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2008-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-113 · Grænseprojektet gav hver side sin egen afhængighedskø."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-113"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-2008-001",
+      "type": "Related",
+      "label": "Germany and Denmark establish the Fehmarnbelt project"
+    }
+  ]
+}

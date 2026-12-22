@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1948-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1948,
+    "month": 4,
+    "day": 1,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1948-04-01"
+  },
+  "category": "Political",
+  "title": "Faroe Islands Home Rule takes effect",
+  "historical": {
+    "summary": "The Faroe Islands' Home Rule arrangement took effect in 1948 under an act of the Danish Parliament. It established Faroese legislative and executive authority in transferred domestic fields while leaving other responsibilities with the Danish authorities.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-117"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1948-001 / 1948-04-01",
+  "translations": {
+    "da-DK": {
+      "title": "Færøernes hjemmestyre træder i kraft",
+      "category": "Politik",
+      "historicalSummary": "Færøernes hjemmestyreordning trådte i kraft i 1948 efter en lov vedtaget af Rigsdagen. Den etablerede færøsk lovgivende og udøvende myndighed på overtagne indenrigsområder, mens andre ansvarsområder forblev hos de danske myndigheder."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1948-001",
+      "incidentId": "DK-1948-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-112 · Devolution needed an explicit responsibility map so two administrations would not claim the same endpoint.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1948-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-112 · Selvstyre krævede en tydelig ansvarsfordeling, så to forvaltninger ikke gjorde krav på samme område."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-112"
+  ],
+  "relations": []
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1933-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1933,
+    "month": 3,
+    "day": 23,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1933-03-23"
+  },
+  "category": "Political",
+  "title": "The Reichstag passes the Enabling Act",
+  "historical": {
+    "summary": "On 23 March 1933, the Reichstag passed the Enabling Act amid intimidation and persecution of political opponents. It allowed the Reich government to legislate without parliamentary approval and helped dismantle constitutional checks.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-112"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1933-001 / 1933",
+  "translations": {
+    "da-DK": {
+      "title": "Rigsdagen vedtager bemyndigelsesloven",
+      "category": "Politik",
+      "historicalSummary": "Den 23. marts 1933 vedtog Rigsdagen bemyndigelsesloven under intimidering og forfølgelse af politiske modstandere. Loven tillod rigets regering at lovgive uden parlamentarisk godkendelse og bidrog til at nedbryde forfatningsmæssige kontrolmekanismer."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1933-001",
+      "incidentId": "DE-1933-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-109 · The emergency override removed the review process and then made the override permanent.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1933-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-109 · Nødtilsidesættelsen fjernede kontrolprocessen og gjorde derefter tilsidesættelsen permanent."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-109"
+  ]
+}

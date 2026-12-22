@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1979-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1979,
+    "month": 5,
+    "day": 1,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1979-05-01"
+  },
+  "category": "Political",
+  "title": "Greenland Home Rule begins",
+  "historical": {
+    "summary": "Greenland's Home Rule arrangement took effect on 1 May 1979. It established Greenlandic institutions with legislative and executive authority over transferred fields within the Danish Realm; the 2009 Self-Government Act later replaced this arrangement.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-115"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1979-001 / 1979-05-01",
+  "translations": {
+    "da-DK": {
+      "title": "Grønlands hjemmestyre begynder",
+      "category": "Politik",
+      "historicalSummary": "Grønlands hjemmestyreordning trådte i kraft den 1. maj 1979. Den etablerede grønlandske institutioner med lovgivende og udøvende myndighed på overtagne områder inden for riget; selvstyreloven fra 2009 afløste senere ordningen."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1979-001",
+      "incidentId": "DK-1979-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-112 · Authority moved by policy area, so the interface needed a field-by-field ownership map.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1979-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-112 · Myndighed blev overført område for område, så grænsefladen krævede en tydelig ejerfordeling."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-112"
+  ],
+  "relations": []
+}

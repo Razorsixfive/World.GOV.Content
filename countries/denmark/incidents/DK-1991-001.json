@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1991-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1991,
+    "month": 3,
+    "day": 23,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1991-03-23"
+  },
+  "category": "Infrastructure",
+  "title": "Denmark and Sweden agree to build the Øresund Link",
+  "historical": {
+    "summary": "Denmark and Sweden signed an agreement on 23 March 1991 to build a fixed link across the Øresund. The agreement established a bilateral project framework; it was not a Danish-German border crossing.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-105"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1991-001 / 1991",
+  "translations": {
+    "da-DK": {
+      "title": "Danmark og Sverige aftaler Øresundsforbindelsen",
+      "category": "Infrastruktur",
+      "historicalSummary": "Danmark og Sverige indgik den 23. marts 1991 en aftale om en fast forbindelse over Øresund. Aftalen fastlagde rammerne for et bilateralt projekt; det var ikke en dansk-tysk grænsepassage."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1991-001",
+      "incidentId": "DK-1991-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-113 · A three-part connection passed integration tests across the sound.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1991-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-113 · En tredelt forbindelse bestod integrationstesten på tværs af sundet."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-113"
+  ]
+}

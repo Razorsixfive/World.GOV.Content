@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1945-002",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1945,
+    "month": 5,
+    "day": 8,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1945-05-08"
+  },
+  "category": "War",
+  "title": "German surrender ends the war in Europe",
+  "historical": {
+    "summary": "The German armed forces' unconditional surrender took effect at 23:01 Central European Time on 8 May 1945, ending the Second World War in Europe. Military representatives signed the surrender instruments. The surrender was a military act; it did not itself settle Germany's political future. The war continued in the Asia-Pacific until later in 1945.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-122"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1945-002 / 1945-05-08",
+  "translations": {
+    "da-DK": {
+      "title": "Tysk kapitulation afslutter krigen i Europa",
+      "category": "Krig",
+      "historicalSummary": "Den tyske værnemagts betingelsesløse kapitulation trådte i kraft kl. 23.01 centraleuropæisk tid den 8. maj 1945 og afsluttede Anden Verdenskrig i Europa. Militære repræsentanter underskrev kapitulationsdokumenterne. Kapitulationen var en militær handling; den fastlagde ikke i sig selv Tysklands politiske fremtid. Krigen fortsatte i Asien og Stillehavsområdet indtil senere i 1945."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1945-002",
+      "incidentId": "DE-1945-002",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-111 · Military termination and political settlement were separate records in the postwar handover.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1945-002 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-111 · Militær afslutning og politisk ordning var særskilte registreringer i efterkrigstidens overdragelse."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-111"
+  ],
+  "relations": []
+}

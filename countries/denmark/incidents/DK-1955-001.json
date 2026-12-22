@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1955-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1955,
+    "month": 3,
+    "day": 29,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1955-03-29"
+  },
+  "category": "Political",
+  "title": "Copenhagen Declaration recognizes minority rights",
+  "historical": {
+    "summary": "Denmark issued the Copenhagen Declaration on 29 March 1955 concerning the rights of the German minority in Denmark. Together with the Bonn Declaration, it formed part of the bilateral minority framework.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-102",
+      "SRC-DK-104"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1955-001 / 1955",
+  "translations": {
+    "da-DK": {
+      "title": "København-erklæringen anerkender mindretalsrettigheder",
+      "category": "Politik",
+      "historicalSummary": "Danmark udsendte København-erklæringen den 29. marts 1955 om det tyske mindretals rettigheder i Danmark. Sammen med Bonn-erklæringen blev den del af den bilaterale mindretalsordning.",
+      "relationLabels": {
+        "DE-1955-001": "Bonn-erklæringen anerkender mindretalsrettigheder"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1955-001",
+      "incidentId": "DK-1955-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-113 · The interface contract named rights before enumerating edge cases.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1955-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-113 · Grænsefladekontrakten navngav rettigheder før særtilfældene."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-113"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1955-001",
+      "type": "Related",
+      "label": "Bonn Declaration recognizes minority rights"
+    }
+  ]
+}

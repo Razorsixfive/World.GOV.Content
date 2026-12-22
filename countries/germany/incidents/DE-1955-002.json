@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1955-002",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1955,
+    "month": 5,
+    "day": 6,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1955-05-06"
+  },
+  "category": "Political",
+  "title": "Federal Republic of Germany joins NATO",
+  "historical": {
+    "summary": "The Federal Republic of Germany became a member of NATO on 6 May 1955. Accession followed the Paris Agreements and was part of the postwar integration of West Germany into collective defence structures. The German Democratic Republic was not a NATO member.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-118"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1955-002 / 1955-05-06",
+  "translations": {
+    "da-DK": {
+      "title": "Forbundsrepublikken Tyskland bliver medlem af NATO",
+      "category": "Politik",
+      "historicalSummary": "Forbundsrepublikken Tyskland blev medlem af NATO den 6. maj 1955. Optagelsen fulgte efter Parisaftalerne og indgik i Vesttysklands integration i kollektive forsvarsstrukturer efter krigen. Den Tyske Demokratiske Republik var ikke NATO-medlem."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1955-002",
+      "incidentId": "DE-1955-002",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-113 · Membership created external defence dependencies with explicit geographic and institutional scope.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1955-002 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-113 · Medlemskabet skabte eksterne forsvarsafhængigheder med tydeligt geografisk og institutionelt omfang."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-113"
+  ],
+  "relations": []
+}

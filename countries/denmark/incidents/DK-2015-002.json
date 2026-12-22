@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-2015-002",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 2015,
+    "month": 4,
+    "day": 28,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "2015-04-28"
+  },
+  "category": "Infrastructure",
+  "title": "The Folketing authorizes Fehmarnbelt construction",
+  "historical": {
+    "summary": "The Folketing adopted the Danish Construction Act for the Fehmarnbelt Fixed Link on 28 April 2015. The act authorized construction and operation within Denmark; German approvals followed a separate process.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-106"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-2015-002 / 2015",
+  "translations": {
+    "da-DK": {
+      "title": "Folketinget vedtager anlægslov for Femern Bælt",
+      "category": "Infrastruktur",
+      "historicalSummary": "Folketinget vedtog anlægsloven for Femern Bælt-forbindelsen den 28. april 2015. Loven gav hjemmel til anlæg og drift i Danmark; tyske godkendelser fulgte en særskilt proces.",
+      "relationLabels": {
+        "DE-2019-001": "Tysk planlægningstilladelse fremmer Femern Bælt-forbindelsen"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-2015-002",
+      "incidentId": "DK-2015-002",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-113 · One jurisdiction reached its release gate; the other kept its own checklist.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2015-002 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-113 · Én jurisdiktion nåede sin frigivelsesport; den anden beholdt sin egen tjekliste."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-113"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-2019-001",
+      "type": "Related",
+      "label": "German plan approval for the Fehmarnbelt link"
+    }
+  ]
+}

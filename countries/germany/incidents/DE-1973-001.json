@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1973-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1973,
+    "month": 1,
+    "day": 1,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1973-01-01"
+  },
+  "category": "Political",
+  "title": "The Federal Republic participates in European Community enlargement",
+  "historical": {
+    "summary": "The United Kingdom, Ireland and Denmark joined the European Communities on 1 January 1973. The Federal Republic of Germany was already a member and participated in the enlarged Community.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-109"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1973-001 / 1973",
+  "translations": {
+    "da-DK": {
+      "title": "Forbundsrepublikken deltager i EF-udvidelsen",
+      "category": "Politik",
+      "historicalSummary": "Storbritannien, Irland og Danmark tiltrådte De Europæiske Fællesskaber den 1. januar 1973. Forbundsrepublikken Tyskland var allerede medlem og deltog i det udvidede fællesskab.",
+      "relationLabels": {
+        "DK-1973-001": "Danmarks tiltrædelse"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1973-001",
+      "incidentId": "DE-1973-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-001 · An existing member received three new endpoints to monitor.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1973-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-001 · Et eksisterende medlem fik tre nye endepunkter at overvåge."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-001"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1973-001",
+      "type": "Related",
+      "label": "Denmark’s accession record"
+    }
+  ]
+}

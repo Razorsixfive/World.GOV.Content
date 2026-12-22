@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-2009-002",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 2009,
+    "month": 6,
+    "day": 21,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "2009-06-21"
+  },
+  "category": "Political",
+  "title": "Greenland Self-Government Act takes effect",
+  "historical": {
+    "summary": "The Greenland Self-Government Act entered into force on 21 June 2009, replacing the Home Rule arrangement established in 1979. Its preamble recognizes the people of Greenland as a people under international law with a right to self-determination; the Act allocates responsibilities between Greenlandic and Danish authorities.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-115"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-2009-002 / 2009-06-21",
+  "translations": {
+    "da-DK": {
+      "title": "Grønlands selvstyrelov træder i kraft",
+      "category": "Politik",
+      "historicalSummary": "Grønlands selvstyrelov trådte i kraft den 21. juni 2009 og afløste hjemmestyreordningen fra 1979. Lovens præambel anerkender det grønlandske folk som et folk i folkeretlig forstand med ret til selvbestemmelse; loven fordeler ansvarsområder mellem grønlandske og danske myndigheder."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-2009-002",
+      "incidentId": "DK-2009-002",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-112 · The 2009 transition updated responsibility boundaries and recognized self-determination in the constitutional contract.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2009-002 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-112 · Overgangen i 2009 opdaterede ansvarsgrænserne og anerkendte selvbestemmelse i den forfatningsmæssige ordning."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-112"
+  ],
+  "relations": []
+}

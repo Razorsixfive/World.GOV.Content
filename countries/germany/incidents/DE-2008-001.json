@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-2008-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 2008,
+    "month": 9,
+    "day": 3,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "2008-09-03"
+  },
+  "category": "Infrastructure",
+  "title": "Germany and Denmark establish the Fehmarnbelt project",
+  "historical": {
+    "summary": "Denmark and Germany signed the Fehmarnbelt state treaty on 3 September 2008. National parliaments ratified it in 2009, with each country responsible for approvals and associated works in its own territory.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-107"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-2008-001 / 2008",
+  "translations": {
+    "da-DK": {
+      "title": "Tyskland og Danmark etablerer Femern Bælt-projektet",
+      "category": "Infrastruktur",
+      "historicalSummary": "Danmark og Tyskland underskrev statstraktaten om Femern Bælt den 3. september 2008. De nationale parlamenter ratificerede den i 2009, og hvert land havde ansvar for godkendelser og tilknyttede anlæg på eget territorium.",
+      "relationLabels": {
+        "DK-2008-001": "Danmark og Tyskland underskriver Femern Bælt-traktaten"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-2008-001",
+      "incidentId": "DE-2008-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-111 · The treaty coupled two approval pipelines without merging them.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-2008-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-111 · Traktaten koblede to godkendelsesforløb uden at slå dem sammen."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-111"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-2008-001",
+      "type": "Related",
+      "label": "Denmark and Germany sign the Fehmarnbelt treaty"
+    }
+  ]
+}

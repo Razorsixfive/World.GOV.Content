@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1918-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1918,
+    "month": 11,
+    "day": 9,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1918-11-09"
+  },
+  "category": "Political",
+  "title": "The German Empire becomes a republic",
+  "historical": {
+    "summary": "On 9 November 1918, Philipp Scheidemann proclaimed a German republic from the Reichstag building during the November Revolution. The proclamation followed the collapse of the imperial order; the subsequent constitutional settlement came in 1919.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-111"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1918-001 / 1918",
+  "translations": {
+    "da-DK": {
+      "title": "Det tyske kejserrige bliver en republik",
+      "category": "Politik",
+      "historicalSummary": "Den 9. november 1918 proklamerede Philipp Scheidemann en tysk republik fra Rigsdagsbygningen under Novemberrevolutionen. Proklamationen fulgte efter kejserrigets sammenbrud; den efterfølgende forfatningsordning kom i 1919."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1918-001",
+      "incidentId": "DE-1918-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-110 · The legacy instance stopped; the replacement constitution was still compiling.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1918-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-110 · Den gamle instans stoppede; erstatningsforfatningen var stadig under kompilering."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-110"
+  ]
+}

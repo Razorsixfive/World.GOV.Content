@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1916-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1916,
+    "month": 12,
+    "day": 14,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1916-12-14"
+  },
+  "category": "Political",
+  "title": "Referendum on the Danish West Indies",
+  "historical": {
+    "summary": "Denmark's first national referendum approved the proposed sale of the Danish West Indies to the United States. The vote was advisory: the Danish Parliament made the final decision. The inhabitants of the islands were not permitted to vote on the transfer.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-112"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1916-001 / 1916-12-14",
+  "translations": {
+    "da-DK": {
+      "title": "Folkeafstemning om Dansk Vestindien",
+      "category": "Politik",
+      "historicalSummary": "Danmarks første landsdækkende folkeafstemning støttede det foreslåede salg af Dansk Vestindien til USA. Afstemningen var rådgivende; Rigsdagen traf den endelige beslutning. Øernes indbyggere fik ikke lov til at stemme om overdragelsen."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1916-001",
+      "incidentId": "DK-1916-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-111 · A remote electorate changed the territory configuration while the residents had no ballot in the release process.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1916-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-111 · Et fjernt vælgerkorps ændrede territoriets konfiguration, mens beboerne ikke fik en stemme i frigivelsesforløbet."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-111"
+  ],
+  "relations": []
+}

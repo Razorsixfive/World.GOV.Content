@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1955-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1955,
+    "month": 3,
+    "day": 29,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1955-03-29"
+  },
+  "category": "Political",
+  "title": "Bonn Declaration recognizes minority rights",
+  "historical": {
+    "summary": "The Federal Republic of Germany issued the Bonn Declaration on 29 March 1955 concerning the rights of the Danish minority in Schleswig-Holstein. The paired Copenhagen Declaration addressed the German minority in Denmark.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-105"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1955-001 / 1955",
+  "translations": {
+    "da-DK": {
+      "title": "Bonn-erklæringen anerkender mindretalsrettigheder",
+      "category": "Politik",
+      "historicalSummary": "Forbundsrepublikken Tyskland udsendte Bonn-erklæringen den 29. marts 1955 om det danske mindretals rettigheder i Slesvig-Holsten. Den tilhørende København-erklæring omhandlede det tyske mindretal i Danmark.",
+      "relationLabels": {
+        "DK-1955-001": "København-erklæringen anerkender mindretalsrettigheder"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1955-001",
+      "incidentId": "DE-1955-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-108 · Minority rights were made explicit in the border’s governance interface.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1955-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-108 · Mindretalsrettigheder blev gjort tydelige i grænsens forvaltningsgrænseflade."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-108"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1955-001",
+      "type": "Related",
+      "label": "Copenhagen Declaration recognizes minority rights"
+    }
+  ]
+}

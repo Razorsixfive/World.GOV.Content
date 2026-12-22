@@ -19,24 +19,21 @@ Take DK-1939-001. A majority of votes cast and a majority of eligible voters ans
 
 1. Check existing IDs and [editorial policy](https://github.com/Razorsixfive/World.GOV/blob/main/docs/editorial-policy.md). Record the source title, URL, relevant passage, uncertainty and reuse terms.
 2. Use [Content Studio](https://github.com/Razorsixfive/World.GOV/blob/main/docs/content-studio.md). Create a data-only country or add only the new material for a bundled country. Keep the downloaded draft outside the pinned inventory.
-3. Validate with a separately trusted engine. Open a focused pull request for review with the proposed data, previous version, validation result and evidence. Keep unreviewed packages outside VERSION and countries. Request language and historical review separately. Follow [contribution and rights guidance](CONTRIBUTING.md) and [security guidance](SECURITY.md).
+3. Validate the candidate commit with a trusted engine. Submit a focused pull request with evidence, uncertainty, authorship and reuse terms. Follow the [contribution guide](CONTRIBUTING.md) and [security guidance](SECURITY.md). A maintainer can merge or push to main after checking the changes.
 
-## Inspect the candidate offline
+## Validate a Git snapshot offline
 
-Package 2.0.0 preserves the eleven original German files and extends the German and Danish manifests in memory. The [engine](https://github.com/Razorsixfive/World.GOV) retains Denmark.NET and the offline references. VERSION and countries form the 46-file inventory. The trusted engine holds the detached descriptor, plan and platform locks.
-
-Run the first two commands from the trusted engine root. The optional third command also needs the compact research projection from the Experiments checkout. Add `--lf` for the Git LF engine.
+Package 2.0.0 preserves the original German overlay and extends the German and Danish manifests in memory. The [engine](https://github.com/Razorsixfive/World.GOV) retains Denmark.NET and the bundled references. From a trusted engine checkout run the following against the adjacent Content checkout.
 
 ~~~sh
 dotnet build World.GOV.sln -c Release
-dotnet run --project src/World.GOV.Cli -c Release --no-build -- validate --content-root ../World.GOV.Content --content-sha256 2314fa67e6476b3ec78ebe706768b2f7dd24dea128d66ea76657c8a0937fcb65
-python -B scripts/rehearse_ecosystem.py ../World.GOV.Content ../World.GOV.Experiments/research/council-1.0.0.json --expanded
+dotnet run --project src/World.GOV.Cli -c Release --no-build -- ecosystem validate ../World.GOV.Content
 ~~~
 
-Expect two countries, 42 incidents and 51 sources. The validator checks identity and consistency. Independent review of authorship, rights, translations and source support remains open.
+This reads committed HEAD. Uncommitted files are excluded. The initial combined catalog has two countries, 42 incidents and 51 sources. The validator checks structure and references. The maintainer checks historical accuracy, translation and rights.
 
-## Versions and recovery
+## Publication and recovery
 
-Use major versions for compatibility changes, minor versions for additions and patches for corrections. A new inventory needs new review. The previous 1.0.0 German tree at `0afc8ec14d5bb986e897b873a3519a2cbf30cdab` uses digest `f19b46497ef6797d231ebc701946ad8cabba1bd410a70987a848d87666e384e4`. Historical rehearsals can include the original README. Restore the exact tree in isolation and use the matching plan and lock.
+Content CI checks pull requests and main. World.GOV checks main every six hours and on engine publication runs. A maintainer push or merge authorizes automatic publication after engine validation. The engine generates file hashes, a descriptor, dependency plan and lock from one immutable commit. Keep compatible changes within 2.0.x. Historical 1.0.0 remains available at `0afc8ec14d5bb986e897b873a3519a2cbf30cdab`.
 
-Deselect the pack to return to the standalone catalog. Compare fresh exports before reselecting a version. Preserve the prior bundle, the independent research selection and current government state. See [release and withdrawal](https://github.com/Razorsixfive/World.GOV/blob/main/docs/ecosystem-release.md).
+Inspect [Pages runs](https://github.com/Razorsixfive/World.GOV/actions/workflows/deploy-pages.yml) and Engineering for the selected identity. Failed builds leave the previous site in place. See [refresh, withdrawal and rollback](https://github.com/Razorsixfive/World.GOV/blob/main/docs/ecosystem-release.md).

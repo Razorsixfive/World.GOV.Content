@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1848-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1848,
+    "month": 3,
+    "day": null,
+    "endYear": null,
+    "precision": "month",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "March 1848"
+  },
+  "category": "Political",
+  "title": "The Schleswig-Holstein uprising begins",
+  "historical": {
+    "summary": "In March 1848, conflict over the succession and constitutional status of the duchies of Schleswig and Holstein escalated into an armed uprising against Danish rule. Holstein was a member of the German Confederation; Schleswig was not.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-108"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1848-001 / 1848",
+  "translations": {
+    "da-DK": {
+      "title": "Oprøret i Slesvig-Holsten begynder",
+      "category": "Politik",
+      "historicalSummary": "I marts 1848 udviklede striden om arvefølgen og hertugdømmerne Slesvig og Holstens forfatningsmæssige stilling sig til et væbnet oprør mod dansk styre. Holsten var medlem af Det Tyske Forbund; Slesvig var det ikke.",
+      "relationLabels": {
+        "DE-1848-001": "Frankfurtersamlingen behandler Slesvig-Holsten"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1848-001",
+      "incidentId": "DK-1848-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-106 · The jurisdiction map arrived after the first deployment.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1848-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-106 · Kompetencekortet ankom efter første udsendelse."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-106"
+  ],
+  "relations": [
+    {
+      "incidentId": "DE-1848-001",
+      "type": "Related",
+      "label": "The Frankfurt Assembly addresses Schleswig-Holstein"
+    }
+  ]
+}

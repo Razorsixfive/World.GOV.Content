@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1857-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1857,
+    "month": 3,
+    "day": 14,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1857-03-14"
+  },
+  "category": "Economic",
+  "title": "Sound Dues settlement ends tolls on international shipping",
+  "historical": {
+    "summary": "Denmark and several European powers signed the general convention on 14 March 1857 to redeem the Sound and Belt dues, ending the toll system for ships of the participating states in return for compensation. Denmark also concluded separate bilateral arrangements, including a convention with the United States signed on 11 April 1857. The change reshaped an important Baltic trade passage.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-119",
+      "SRC-DK-120"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1857-001 / 1857-03-14",
+  "translations": {
+    "da-DK": {
+      "title": "Aftalen om Øresundstolden afskaffer told på international skibsfart",
+      "category": "Økonomi",
+      "historicalSummary": "Danmark og flere europæiske magter underskrev den generelle konvention om afvikling af Øresunds- og Bælttolden den 14. marts 1857. Aftalen afskaffede toldsystemet for de deltagende staters skibe mod kompensation. Danmark indgik også særskilte bilaterale aftaler, herunder en konvention med USA underskrevet den 11. april 1857. Ændringen omformede en vigtig handelsrute til Østersøen."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1857-001",
+      "incidentId": "DK-1857-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-110 · A revenue boundary became a navigation interface shared by multiple treaty partners.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1857-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-110 · En indtægtsgrænse blev til en navigationsgrænseflade delt mellem flere traktatparter."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-110"
+  ],
+  "relations": []
+}

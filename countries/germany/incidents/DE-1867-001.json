@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1867-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1867,
+    "month": null,
+    "day": null,
+    "endYear": null,
+    "precision": "year",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1867"
+  },
+  "category": "Political",
+  "title": "North German Confederation adopts a constitution",
+  "historical": {
+    "summary": "The North German Confederation adopted a constitution in 1867 after Prussia's victory over Austria and the dissolution of the German Confederation. It created a federal state among northern German states and formed an institutional precursor to the German Empire established in 1871. The Confederation was not the modern Federal Republic of Germany.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-115"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1867-001 / 1867",
+  "translations": {
+    "da-DK": {
+      "title": "Det Nordtyske Forbund vedtager en forfatning",
+      "category": "Politik",
+      "historicalSummary": "Det Nordtyske Forbund vedtog en forfatning i 1867 efter Preussens sejr over Østrig og opløsningen af Det Tyske Forbund. Forfatningen skabte en forbundsstat blandt nordtyske stater og blev en institutionel forløber for Det Tyske Kejserrige, der blev oprettet i 1871. Forbundet var ikke det moderne Forbundsrepublikken Tyskland."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1867-001",
+      "incidentId": "DE-1867-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-106 · Federal boundaries and institutional ownership changed before the later imperial system was provisioned.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1867-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-106 · Forbundsgrænser og institutionelt ejerskab blev ændret, før det senere kejserrige blev sat i drift."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-106"
+  ],
+  "relations": []
+}

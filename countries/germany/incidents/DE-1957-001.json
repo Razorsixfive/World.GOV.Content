@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1957-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1957,
+    "month": 3,
+    "day": 25,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1957-03-25"
+  },
+  "category": "Political",
+  "title": "Treaties of Rome establish the EEC and Euratom",
+  "historical": {
+    "summary": "The Federal Republic of Germany was one of six states that signed the Treaties of Rome on 25 March 1957. The treaties established the European Economic Community and Euratom, creating new institutions for economic integration and nuclear cooperation. Denmark was not a signatory and joined the EEC later, in 1973.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-120"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1957-001 / 1957-03-25",
+  "translations": {
+    "da-DK": {
+      "title": "Romtraktaterne opretter EØF og Euratom",
+      "category": "Politik",
+      "historicalSummary": "Forbundsrepublikken Tyskland var en af de seks stater, der underskrev Romtraktaterne den 25. marts 1957. Traktaterne oprettede Det Europæiske Økonomiske Fællesskab og Euratom og skabte nye institutioner for økonomisk integration og atomsamarbejde. Danmark var ikke underskriver og blev først medlem af EØF i 1973."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1957-001",
+      "incidentId": "DE-1957-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-113 · Treaty commitments created institutional interfaces that required later accessions to preserve compatibility.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1957-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-113 · Traktatforpligtelser skabte institutionelle grænseflader, som senere tiltrædelser måtte bevare kompatible."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-113"
+  ],
+  "relations": []
+}

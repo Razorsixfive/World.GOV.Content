@@ -142,5 +142,140 @@
     },
     "relatedNodes": [],
     "relationshipIds": []
+  },
+  {
+    "id": "DK-PM-AUGUST-1943",
+    "title": "The government leaves office during the occupation / Regeringen træder tilbage under besættelsen",
+    "kind": "Failure",
+    "incidentId": "DK-1943-001",
+    "place": "Denmark / Danmark",
+    "period": "1940–1945",
+    "reviewReference": "World.GOV.Content 2.0.0 / DK-1943-001",
+    "summary": {
+      "attribution": "Aarhus University",
+      "evidence": {
+        "summary": "The Danish government resigned on 29 August 1943 after German demands and unrest during the occupation. / Den danske regering trådte tilbage den 29. august 1943 efter tyske krav og uro under besættelsen.",
+        "evidenceStatus": "Documented",
+        "sources": [
+          "SRC-DK-103"
+        ]
+      }
+    },
+    "context": {
+      "attribution": "Aarhus University",
+      "evidence": {
+        "summary": "Danish institutions had continued operating under occupation before the August 1943 breakdown; the occupier then exercised more direct control. / Danske institutioner havde fortsat arbejdet under besættelsen før sammenbruddet i august 1943; derefter udøvede besættelsesmagten mere direkte kontrol.",
+        "evidenceStatus": "Documented",
+        "sources": [
+          "SRC-DK-103"
+        ]
+      }
+    },
+    "timeline": [
+      {
+        "date": {
+          "startYear": 1943,
+          "month": 8,
+          "day": 29,
+          "endYear": null,
+          "precision": "day",
+          "calendar": "gregorian",
+          "circa": false,
+          "displayText": "1943-08-29"
+        },
+        "claim": {
+          "attribution": "Aarhus University",
+          "evidence": {
+            "summary": "The government resigned; German forces disarmed the Danish military. / Regeringen trådte tilbage; tyske styrker afvæbnede det danske militær.",
+            "evidenceStatus": "Documented",
+            "sources": [
+              "SRC-DK-103"
+            ]
+          }
+        },
+        "incidentId": "DK-1943-001"
+      }
+    ],
+    "sections": {
+      "factors": {
+        "claims": [
+          {
+            "attribution": "Aarhus University",
+            "evidence": {
+              "summary": "German demands and unrest during the occupation preceded the resignation. / Tyske krav og uro under besættelsen gik forud for tilbagetrædelsen.",
+              "evidenceStatus": "Documented",
+              "sources": [
+                "SRC-DK-103"
+              ]
+            }
+          }
+        ]
+      },
+      "interpretations": {
+        "claims": [],
+        "uncertainty": "The record does not assess the relative importance of different causes. / Registreringen vurderer ikke de forskellige årsagers relative betydning."
+      },
+      "impact": {
+        "claims": [
+          {
+            "attribution": "Aarhus University",
+            "evidence": {
+              "summary": "German forces disarmed the Danish military and assumed more direct control. / Tyske styrker afvæbnede det danske militær og overtog mere direkte kontrol.",
+              "evidenceStatus": "Documented",
+              "sources": [
+                "SRC-DK-103"
+              ]
+            }
+          }
+        ]
+      },
+      "responses": {
+        "claims": [],
+        "uncertainty": "This review does not assess individual resistance or civilian responses. / Denne analyse vurderer ikke individuel modstand eller civilbefolkningens reaktioner."
+      },
+      "corrections": {
+        "claims": [],
+        "uncertainty": "No factual correction is proposed. / Der foreslås ingen faktuel rettelse."
+      },
+      "outcomes": {
+        "claims": [
+          {
+            "attribution": "Aarhus University",
+            "evidence": {
+              "summary": "Denmark remained occupied until May 1945. / Danmark forblev besat indtil maj 1945.",
+              "evidenceStatus": "Documented",
+              "sources": [
+                "SRC-DK-103"
+              ]
+            }
+          }
+        ]
+      },
+      "recurrence": {
+        "claims": [],
+        "uncertainty": "One event record cannot establish a recurring pattern. / Én hændelse kan ikke fastslå et tilbagevendende mønster."
+      },
+      "lessons": {
+        "claims": [
+          {
+            "attribution": "World.GOV",
+            "evidence": {
+              "summary": "A continuity plan should record which constitutional functions can legally continue when ordinary government resigns. / En kontinuitetsplan bør registrere, hvilke forfatningsmæssige funktioner der lovligt kan fortsætte, når den ordinære regering træder tilbage.",
+              "evidenceStatus": "Interpretive",
+              "sources": [
+                "SRC-DK-103"
+              ],
+              "uncertainty": "Fictional administrative recommendation, not a historical finding. / Fiktiv administrativ anbefaling, ikke et historisk faktum."
+            }
+          }
+        ]
+      }
+    },
+    "relatedNodes": [],
+    "relationshipIds": [],
+    "fiction": {
+      "response": "The continuity service must preserve the resignation record while refusing to simulate constitutional authority that no longer exists.",
+      "patternIds": []
+    }
   }
 ]

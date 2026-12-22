@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1918-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1918,
+    "month": null,
+    "day": null,
+    "endYear": null,
+    "precision": "year",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1918"
+  },
+  "category": "Political",
+  "title": "Iceland becomes a sovereign state in personal union",
+  "historical": {
+    "summary": "Under the 1918 Danish-Icelandic Act of Union, Iceland became a sovereign state in personal union with Denmark under the same monarch. Iceland's remaining constitutional connection to the Danish crown ended when the republic was established in 1944.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-114"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1918-001 / 1918",
+  "translations": {
+    "da-DK": {
+      "title": "Island bliver en suveræn stat i personalunion",
+      "category": "Politik",
+      "historicalSummary": "Efter den dansk-islandske unionslov af 1918 blev Island en suveræn stat i personalunion med Danmark under samme monark. Islands resterende forfatningsmæssige forbindelse til den danske krone ophørte, da republikken blev oprettet i 1944."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1918-001",
+      "incidentId": "DK-1918-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-112 · Sovereignty and shared head-of-state status were separate fields in the constitutional record.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1918-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-112 · Suverænitet og fælles statsoverhoved var adskilte felter i den forfatningsmæssige registrering."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-112"
+  ],
+  "relations": []
+}

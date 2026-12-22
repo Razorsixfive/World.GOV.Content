@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1920-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1920,
+    "month": 3,
+    "day": 14,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1920-03-14"
+  },
+  "category": "Political",
+  "title": "Southern Schleswig votes to remain in Germany",
+  "historical": {
+    "summary": "In the 14 March 1920 plebiscite in the second voting zone, a large majority chose Germany. Combined with the February northern-zone vote for Denmark, the results informed the postwar border settlement.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-108"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1920-001 / 1920",
+  "translations": {
+    "da-DK": {
+      "title": "Sydslesvig stemmer for at forblive tysk",
+      "category": "Politik",
+      "historicalSummary": "Ved folkeafstemningen den 14. marts 1920 i den anden afstemningszone stemte et stort flertal for Tyskland. Sammen med februars nordlige afstemning for Danmark indgik resultaterne i efterkrigstidens grænseordning.",
+      "relationLabels": {
+        "DK-1920-001": "Den danske genforeningshistorik"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1920-001",
+      "incidentId": "DE-1920-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-108 · Two zone results were merged only after the geography review.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1920-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-108 · To zoneresultater blev først samlet efter geografisk kontrol."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-108"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1920-001",
+      "type": "Related",
+      "label": "The Danish reunification record"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1919-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1919,
+    "month": 8,
+    "day": 14,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1919-08-14"
+  },
+  "category": "Political",
+  "title": "The Weimar Constitution enters into force",
+  "historical": {
+    "summary": "The National Assembly adopted the Weimar Constitution on 31 July 1919. Reich President Friedrich Ebert signed it on 11 August, and it entered into force on 14 August, establishing the German Reich as a republic.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-111"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1919-001 / 1919",
+  "translations": {
+    "da-DK": {
+      "title": "Weimarforfatningen træder i kraft",
+      "category": "Politik",
+      "historicalSummary": "Nationalforsamlingen vedtog Weimarforfatningen den 31. juli 1919. Rigspræsident Friedrich Ebert underskrev den 11. august, og den trådte i kraft den 14. august og gjorde Det Tyske Rige til en republik."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1919-001",
+      "incidentId": "DE-1919-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-106 · The constitution documented both public rights and an unusually powerful presidential endpoint.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1919-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-106 · Forfatningen dokumenterede både borgerrettigheder og et usædvanligt magtfuldt præsidentielt slutpunkt."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-106"
+  ]
+}

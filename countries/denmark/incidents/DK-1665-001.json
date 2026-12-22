@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "id": "DK-1665-001",
+  "countryIds": [
+    "DK"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1665,
+    "month": 11,
+    "day": 14,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1665-11-14"
+  },
+  "category": "Political",
+  "title": "The Kongelov codifies absolute monarchy",
+  "historical": {
+    "summary": "The Kongelov was signed on 14 November 1665 as the constitutional document of the Danish-Norwegian absolute monarchy. It set out the monarch’s sovereign authority in writing.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DK-110"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DK-1665-001 / 1665",
+  "translations": {
+    "da-DK": {
+      "title": "Kongeloven fastlægger enevælden",
+      "category": "Politik",
+      "historicalSummary": "Kongeloven blev underskrevet den 14. november 1665 som enevældens forfatningsdokument i det dansk-norske monarki. Den fastlagde monarkens suveræne myndighed skriftligt."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DK-1665-001",
+      "incidentId": "DK-1665-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DK-106 · The constitution is immutable; the monarch is the root administrator.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1665-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DK-106 · Forfatningen er uforanderlig; monarken er rodadministrator."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DK-106"
+  ]
+}

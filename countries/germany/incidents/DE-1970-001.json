@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1970-001",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1970,
+    "month": 12,
+    "day": 7,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1970-12-07"
+  },
+  "category": "Political",
+  "title": "Warsaw Treaty opens a path to normalization",
+  "historical": {
+    "summary": "The Federal Republic of Germany and the People's Republic of Poland signed the Warsaw Treaty on 7 December 1970. The treaty provided for normalization of relations and addressed the existing frontier between Poland and Germany. The Federal Republic stated that it respected the existing boundary; later agreements and reunification arrangements completed the international settlement of Germany's borders.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-121"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1970-001 / 1970-12-07",
+  "translations": {
+    "da-DK": {
+      "title": "Warszawatraktaten åbner for normalisering",
+      "category": "Politik",
+      "historicalSummary": "Forbundsrepublikken Tyskland og Folkerepublikken Polen underskrev Warszawatraktaten den 7. december 1970. Traktaten lagde op til normalisering af forbindelserne og omhandlede den eksisterende grænse mellem Polen og Tyskland. Forbundsrepublikken erklærede, at den respekterede den eksisterende grænse; senere aftaler og genforeningsordninger fuldendte den internationale fastlæggelse af Tysklands grænser."
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1970-001",
+      "incidentId": "DE-1970-001",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-107 · Border commitments became durable only through continued diplomatic and constitutional continuity.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1970-001 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-107 · Grænseforpligtelser blev først varige gennem fortsat diplomatisk og forfatningsmæssig kontinuitet."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-107"
+  ],
+  "relations": []
+}

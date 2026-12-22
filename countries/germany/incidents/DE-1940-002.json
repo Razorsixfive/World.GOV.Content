@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "DE-1940-002",
+  "countryIds": [
+    "DE"
+  ],
+  "regions": [
+    "Europe"
+  ],
+  "date": {
+    "startYear": 1940,
+    "month": 4,
+    "day": 9,
+    "endYear": null,
+    "precision": "day",
+    "calendar": "gregorian",
+    "circa": false,
+    "displayText": "1940-04-09"
+  },
+  "category": "War",
+  "title": "German occupation begins in Denmark",
+  "historical": {
+    "summary": "Nazi Germany invaded Denmark on 9 April 1940. Danish resistance ended that morning, while Danish institutions continued to operate under occupation for much of the period until August 1943.",
+    "evidenceStatus": "Documented",
+    "sources": [
+      "SRC-DE-104"
+    ]
+  },
+  "provenance": "World.GOV.Content 2.0.0 / DE-1940-002 / 1940",
+  "translations": {
+    "da-DK": {
+      "title": "Den tyske besættelse af Danmark begynder",
+      "category": "Militær",
+      "historicalSummary": "Nazityskland invaderede Danmark den 9. april 1940. Den danske modstand ophørte samme morgen, mens danske institutioner fortsatte under besættelsen i store dele af perioden frem til august 1943.",
+      "relationLabels": {
+        "DK-1940-001": "Den danske besættelseshistorik"
+      }
+    }
+  },
+  "interpretations": [
+    {
+      "id": "SAT-DE-1940-002",
+      "incidentId": "DE-1940-002",
+      "kind": "satire",
+      "form": "memo",
+      "text": "GOV-DE-109 · A command override was documented; the local system still carried the burden.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1940-002 / fiction",
+      "translations": {
+        "da-DK": "GOV-DE-109 · En kommandotilsidesættelse blev registreret; det lokale system bar stadig byrden."
+      }
+    }
+  ],
+  "tags": [
+    "GOV-DE-109"
+  ],
+  "relations": [
+    {
+      "incidentId": "DK-1940-001",
+      "type": "Related",
+      "label": "The Danish occupation record"
+    }
+  ]
+}
