@@ -21,6 +21,8 @@ Take DK-1939-001. A majority of votes cast and a majority of eligible voters ans
 2. Use [Content Studio](https://github.com/Razorsixfive/World.GOV/blob/main/docs/content-studio.md). Create a data-only country or add only the new material for a bundled country. Keep the downloaded draft outside the pinned inventory.
 3. Validate the candidate commit with a trusted engine. Submit a focused pull request with evidence, uncertainty, authorship and reuse terms. Follow the [contribution guide](CONTRIBUTING.md) and [security guidance](SECURITY.md). A maintainer can merge or push to main after checking the changes.
 
+For larger batches, start with the [historical coverage map](docs/coverage-map.md) and use the [editorial workbench](docs/editorial-workbench.md) to track claim evidence, record shapes, translations, and the Denmark handoff to the engine-owned manifest. Keep dated research evidence in `research/` and keep this guide focused on reusable contribution steps.
+
 ## Validate a Git snapshot offline
 
 Package 2.0.0 preserves the original German overlay and extends the German and Danish manifests in memory. The [engine](https://github.com/Razorsixfive/World.GOV) retains Denmark.NET and the bundled references. From a trusted engine checkout run the following against the adjacent Content checkout.
