@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DK-106 · Forfatningen er uforanderlig; monarken er rodadministrator."
       }
+    },
+    {
+      "id": "DEV-DK-1665-001",
+      "incidentId": "DK-1665-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Model the constitution as immutable configuration; root-level authority has no peer review hook.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1665-001 / fiction"
     }
   ],
   "tags": [

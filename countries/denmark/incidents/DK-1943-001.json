@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "Kontinuitetsplanen gik i vedligeholdelsestilstand, efter at dens forfatningsmæssige operatører trådte tilbage."
       }
+    },
+    {
+      "id": "DEV-DK-1943-001",
+      "incidentId": "DK-1943-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Preserve civil administration state when executive operators resign; continuity needs a documented fallback.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1943-001 / fiction"
     }
   ],
   "tags": [

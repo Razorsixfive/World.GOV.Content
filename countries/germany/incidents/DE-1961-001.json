@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-111 · Grænsesystemet påførte menneskelige omkostninger, som ingen måling af administrativ driftstid kan indfange."
       }
+    },
+    {
+      "id": "DEV-DE-1961-001",
+      "incidentId": "DE-1961-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "A boundary can be technically enforced while imposing severe human harm; availability metrics cannot represent that cost.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1961-001 / fiction"
     }
   ],
   "tags": [

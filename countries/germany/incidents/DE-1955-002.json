@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-113 · Medlemskabet skabte eksterne forsvarsafhængigheder med tydeligt geografisk og institutionelt omfang."
       }
+    },
+    {
+      "id": "DEV-DE-1955-002",
+      "incidentId": "DE-1955-002",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Model alliance membership as a defence commitment with explicit territorial and institutional scope.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1955-002 / fiction"
     }
   ],
   "tags": [

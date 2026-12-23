@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DK-112 · Overgangen i 2009 opdaterede ansvarsgrænserne og anerkendte selvbestemmelse i den forfatningsmæssige ordning."
       }
+    },
+    {
+      "id": "DEV-DK-2009-002",
+      "incidentId": "DK-2009-002",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Version the self-government transition by policy area and preserve the underlying self-determination contract.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2009-002 / fiction"
     }
   ],
   "tags": [

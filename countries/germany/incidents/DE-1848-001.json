@@ -49,6 +49,14 @@
       "translations": {
         "da-DK": "GOV-DE-106 · Den foreslåede stat fik en grænsesag, før forfatningen blev leveret."
       }
+    },
+    {
+      "id": "DEV-DE-1848-001",
+      "incidentId": "DE-1848-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Keep assembly authority, proposed statehood and territorial claims as separate objects until a constitutional merge is ratified.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1848-001 / fiction"
     }
   ],
   "tags": [

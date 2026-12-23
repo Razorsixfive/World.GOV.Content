@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DK-113 · Grænseprojektet gav hver side sin egen afhængighedskø."
       }
+    },
+    {
+      "id": "DEV-DK-2008-001",
+      "incidentId": "DK-2008-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Track the fixed-link treaty as a shared project with separate national approval queues.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2008-001 / fiction"
     }
   ],
   "tags": [

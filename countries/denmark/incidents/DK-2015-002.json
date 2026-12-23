@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DK-113 · Én jurisdiktion nåede sin frigivelsesport; den anden beholdt sin egen tjekliste."
       }
+    },
+    {
+      "id": "DEV-DK-2015-002",
+      "incidentId": "DK-2015-002",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "A construction authorization closes one national review gate; it does not resolve the partner state's separate gate.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2015-002 / fiction"
     }
   ],
   "tags": [

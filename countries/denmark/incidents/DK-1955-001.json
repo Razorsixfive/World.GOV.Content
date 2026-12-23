@@ -49,6 +49,14 @@
       "translations": {
         "da-DK": "GOV-DK-113 · Grænsefladekontrakten navngav rettigheder før særtilfældene."
       }
+    },
+    {
+      "id": "DEV-DK-1955-001",
+      "incidentId": "DK-1955-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Keep minority protections in the public interface contract, including cases the initial schema omitted.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1955-001 / fiction"
     }
   ],
   "tags": [

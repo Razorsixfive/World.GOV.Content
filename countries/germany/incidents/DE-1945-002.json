@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-111 · Militær afslutning og politisk ordning var særskilte registreringer i efterkrigstidens overdragelse."
       }
+    },
+    {
+      "id": "DEV-DE-1945-002",
+      "incidentId": "DE-1945-002",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Keep military surrender, occupation termination and the later political settlement as separate lifecycle events.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1945-002 / fiction"
     }
   ],
   "tags": [

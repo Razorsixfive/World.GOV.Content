@@ -1,13 +1,25 @@
-# GOV-DE-101: Constituting a chamber / Konstituering af et kammer
+# GOV-DE-101: Constituting a Chamber
 
-## Fictional procedure
+Revision: 1.0
+Status: Adopted for the fictional administration
+Review: Maintainer review through a normal pull request
 
-Record the election and the first sitting separately. The seating chart may assign seats but may never elect the president.
+## Purpose
 
-## Fiktiv procedure
+An election result and the first sitting of a newly elected chamber are separate institutional events.
 
-Registrér valget og det første møde hver for sig. Bordplanen må fordele pladser, men må aldrig vælge formanden.
+## Requirements
 
-## Cases / Sager
+Record the election, verified composition and first sitting as distinct events. Seating arrangements MUST NOT be treated as an election or appointment of the chamber’s presiding officer. Preserve the authority and date for each procedural step.
 
-DE-1990-002 · DE-1990-003
+## Verification
+
+The standard is illustrated by DE-1990-002 · DE-1990-003. Content validation resolves these incident references; human review checks that each application remains a fictional administrative lesson and that historical claims remain supported by the incident evidence.
+
+## Satirical implementation note
+
+The seating chart can assign seats; it cannot elect the president.
+
+## Interpretation
+
+This is a fictional administrative standard. It does not replace parliamentary procedure or add facts to the linked records.

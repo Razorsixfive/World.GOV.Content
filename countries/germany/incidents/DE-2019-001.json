@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DE-111 · Sagsbehandlingstid blev en projektafhængighed med sin egen journal."
       }
+    },
+    {
+      "id": "DEV-DE-2019-001",
+      "incidentId": "DE-2019-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Treat review time as a project dependency with a docket and an explicit decision state.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-2019-001 / fiction"
     }
   ],
   "tags": [

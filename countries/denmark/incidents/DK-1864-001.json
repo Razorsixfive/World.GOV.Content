@@ -49,6 +49,14 @@
       "translations": {
         "da-DK": "GOV-DK-109 · Territoriel tilbagerulning krævede tre underskrivere og et kortbilag."
       }
+    },
+    {
+      "id": "DEV-DK-1864-001",
+      "incidentId": "DK-1864-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Move duchy ownership through an explicit treaty migration with all signatories recorded.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1864-001 / fiction"
     }
   ],
   "tags": [

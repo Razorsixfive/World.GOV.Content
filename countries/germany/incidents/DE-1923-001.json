@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-110 · Pengepolitisk stabilisering krævede en troværdig udstedelsesgrænse, efter at valutaen var ophørt med at fungere som stabil målestok."
       }
+    },
+    {
+      "id": "DEV-DE-1923-001",
+      "incidentId": "DE-1923-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Reinitialize the monetary unit with constrained issuance and a credible backing rule after the old measure failed.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1923-001 / fiction"
     }
   ],
   "tags": [

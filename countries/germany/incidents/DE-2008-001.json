@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DE-111 · Traktaten koblede to godkendelsesforløb uden at slå dem sammen."
       }
+    },
+    {
+      "id": "DEV-DE-2008-001",
+      "incidentId": "DE-2008-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Connect Danish and German approval pipelines through the treaty without collapsing their separate legal owners.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-2008-001 / fiction"
     }
   ],
   "tags": [

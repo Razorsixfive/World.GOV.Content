@@ -1,13 +1,25 @@
-# GOV-DK-104: Scope of consent / Samtykkets rækkevidde
+# GOV-DK-104: Scope of Consent
 
-## Fictional procedure
+Revision: 1.0
+Status: Adopted for the fictional administration
+Review: Maintainer review through a normal pull request
 
-Name the institution affected by a vote. Refuse any request to transfer a royal succession decision to the patent court.
+## Purpose
 
-## Fiktiv procedure
+A vote must be connected to the institution and decision that voters were asked to address.
 
-Navngiv den berørte institution. Afvis ethvert forsøg på at overføre en afgørelse om tronfølgen til patentdomstolen.
+## Requirements
 
-## Cases / Sager
+Name the institution, proposal and legal effect covered by each vote. Do not transfer a result to a separate institution or decision without an explicit legal basis. Preserve the wording of the question and distinguish the scope of consent from later implementation.
 
-DK-2009-001 · DK-2014-001
+## Verification
+
+The standard is illustrated by DK-2009-001 · DK-2014-001. Content validation resolves these incident references; human review checks that each application remains a fictional administrative lesson and that historical claims remain supported by the incident evidence.
+
+## Satirical implementation note
+
+The vote result cannot be routed to whichever institutional inbox has the shortest queue.
+
+## Interpretation
+
+This is a fictional scope-control standard. It does not characterize the legal effect of either referendum beyond its documented record.

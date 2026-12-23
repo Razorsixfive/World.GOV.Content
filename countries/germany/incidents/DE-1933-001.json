@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-109 · Nødtilsidesættelsen fjernede kontrolprocessen og gjorde derefter tilsidesættelsen permanent."
       }
+    },
+    {
+      "id": "DEV-DE-1933-001",
+      "incidentId": "DE-1933-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "An emergency permission that disables review needs an expiry; removing the expiry turns a temporary override into a takeover.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1933-001 / fiction"
     }
   ],
   "tags": [

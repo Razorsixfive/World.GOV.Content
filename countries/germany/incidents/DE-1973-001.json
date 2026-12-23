@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DE-001 · Et eksisterende medlem fik tre nye endepunkter at overvåge."
       }
+    },
+    {
+      "id": "DEV-DE-1973-001",
+      "incidentId": "DE-1973-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Add the three new member states as distinct endpoints and test the existing community interfaces against accession.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1973-001 / fiction"
     }
   ],
   "tags": [

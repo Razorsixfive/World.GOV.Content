@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-109 · En ny national ordning byggede på mange eksisterende faglige og lokale administratorer, mens adgangskravene var indlejret i systemet."
       }
+    },
+    {
+      "id": "DEV-DE-1883-001",
+      "incidentId": "DE-1883-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Roll out insurance through existing occupational and local administrators, with eligibility as a versioned rule.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1883-001 / fiction"
     }
   ],
   "tags": [

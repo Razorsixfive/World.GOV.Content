@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DK-111 · Et fjernt vælgerkorps ændrede territoriets konfiguration, mens beboerne ikke fik en stemme i frigivelsesforløbet."
       }
+    },
+    {
+      "id": "DEV-DK-1916-001",
+      "incidentId": "DK-1916-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Record the electorate boundary separately from the affected population; a passing vote does not imply universal consent.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1916-001 / fiction"
     }
   ],
   "tags": [

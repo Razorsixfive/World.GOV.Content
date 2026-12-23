@@ -49,6 +49,14 @@
       "translations": {
         "da-DK": "GOV-DE-112 · Grænsetjenesten gik fra at kontrollere hver anmodning til at stole på fælles regler."
       }
+    },
+    {
+      "id": "DEV-DE-1995-001",
+      "incidentId": "DE-1995-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Replace routine internal checks with shared trust rules while retaining each state's responsibility for the common boundary.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1995-001 / fiction"
     }
   ],
   "tags": [

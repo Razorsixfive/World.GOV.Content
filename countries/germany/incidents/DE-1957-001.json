@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-113 · Traktatforpligtelser skabte institutionelle grænseflader, som senere tiltrædelser måtte bevare kompatible."
       }
+    },
+    {
+      "id": "DEV-DE-1957-001",
+      "incidentId": "DE-1957-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Treat the Rome treaties as linked institutional interfaces; later accessions must preserve their compatibility.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1957-001 / fiction"
     }
   ],
   "tags": [

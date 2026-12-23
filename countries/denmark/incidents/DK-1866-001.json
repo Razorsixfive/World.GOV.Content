@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DK-107 · Opdateringen bevarede de fleste grænseflader, men begrænsede, hvem der kunne skrive til Landstinget."
       }
+    },
+    {
+      "id": "DEV-DK-1866-001",
+      "incidentId": "DK-1866-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Apply constitutional permissions as a role change; verify which chamber can write after the migration.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1866-001 / fiction"
     }
   ],
   "tags": [

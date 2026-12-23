@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-106 · Forfatningen dokumenterede både borgerrettigheder og et usædvanligt magtfuldt præsidentielt slutpunkt."
       }
+    },
+    {
+      "id": "DEV-DE-1919-001",
+      "incidentId": "DE-1919-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Expose rights and emergency powers in the same API; document how the presidential override can affect the system.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1919-001 / fiction"
     }
   ],
   "tags": [

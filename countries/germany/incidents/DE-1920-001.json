@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DE-108 · To zoneresultater blev først samlet efter geografisk kontrol."
       }
+    },
+    {
+      "id": "DEV-DE-1920-001",
+      "incidentId": "DE-1920-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Store each plebiscite zone result against its own geography before combining the border decision.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1920-001 / fiction"
     }
   ],
   "tags": [

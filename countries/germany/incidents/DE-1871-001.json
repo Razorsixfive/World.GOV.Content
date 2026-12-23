@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-106 · Den nye version blev leveret med parlamentet aktiveret og brede beføjelser til den udøvende magt."
       }
+    },
+    {
+      "id": "DEV-DE-1871-001",
+      "incidentId": "DE-1871-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Map imperial institutions to their constitutional roles; parliament and executive permissions were not equivalent.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1871-001 / fiction"
     }
   ],
   "tags": [

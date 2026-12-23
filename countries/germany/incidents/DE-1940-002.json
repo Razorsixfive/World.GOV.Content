@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DE-109 · En kommandotilsidesættelse blev registreret; det lokale system bar stadig byrden."
       }
+    },
+    {
+      "id": "DEV-DE-1940-002",
+      "incidentId": "DE-1940-002",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Label the occupation as external coercion, not a local administrative deployment; keep authority and control distinct.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1940-002 / fiction"
     }
   ],
   "tags": [

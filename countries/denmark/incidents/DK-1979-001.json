@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DK-112 · Myndighed blev overført område for område, så grænsefladen krævede en tydelig ejerfordeling."
       }
+    },
+    {
+      "id": "DEV-DK-1979-001",
+      "incidentId": "DK-1979-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Transfer powers field by field and retain an auditable map of which administration owns each decision.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1979-001 / fiction"
     }
   ],
   "tags": [

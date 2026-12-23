@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DK-112 · Suverænitet og fælles statsoverhoved var adskilte felter i den forfatningsmæssige registrering."
       }
+    },
+    {
+      "id": "DEV-DK-1918-001",
+      "incidentId": "DK-1918-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Represent sovereignty and shared monarchy as independent fields with separate owners.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1918-001 / fiction"
     }
   ],
   "tags": [

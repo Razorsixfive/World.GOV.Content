@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DK-112 · En forfatningsmæssig afhængighed blev afsluttet ved en lokal afstemning."
       }
+    },
+    {
+      "id": "DEV-DK-1944-001",
+      "incidentId": "DK-1944-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Close the union dependency only after the local constitutional process records its own decision.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1944-001 / fiction"
     }
   ],
   "tags": [

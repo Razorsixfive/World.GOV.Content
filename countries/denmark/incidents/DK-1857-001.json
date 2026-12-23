@@ -46,6 +46,14 @@
       "translations": {
         "da-DK": "GOV-DK-110 · En indtægtsgrænse blev til en navigationsgrænseflade delt mellem flere traktatparter."
       }
+    },
+    {
+      "id": "DEV-DK-1857-001",
+      "incidentId": "DK-1857-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Keep the multilateral toll settlement and bilateral compensation agreements as distinct treaty interfaces.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1857-001 / fiction"
     }
   ],
   "tags": [

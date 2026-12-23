@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DE-110 · Det operationelle slutpunkt kom før den politiske oprydning."
       }
+    },
+    {
+      "id": "DEV-DE-1945-001",
+      "incidentId": "DE-1945-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Close the occupation control channel first, then track the separate political and administrative restoration work.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1945-001 / fiction"
     }
   ],
   "tags": [

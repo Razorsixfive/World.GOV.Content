@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DK-111 · Overdragelsesdatoen står klart i registreringen; registreringen kan ikke træde i stedet for samtykke."
       }
+    },
+    {
+      "id": "DEV-DK-1917-001",
+      "incidentId": "DK-1917-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Require a consent record alongside the territory transfer; transfer metadata cannot substitute for authorization.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1917-001 / fiction"
     }
   ],
   "tags": [

@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DK-112 · Selvstyre krævede en tydelig ansvarsfordeling, så to forvaltninger ikke gjorde krav på samme område."
       }
+    },
+    {
+      "id": "DEV-DK-1948-001",
+      "incidentId": "DK-1948-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Partition authority by policy area and publish an ownership map for both administrations.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1948-001 / fiction"
     }
   ],
   "tags": [

@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DK-111 · Fælles grænseregler ankom, efter at den lokale adapter havde afsluttet sit migrationsvindue."
       }
+    },
+    {
+      "id": "DEV-DK-2001-001",
+      "incidentId": "DK-2001-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Deploy common border rules through a local adapter while recording the effective date for each participant.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-2001-001 / fiction"
     }
   ],
   "tags": [

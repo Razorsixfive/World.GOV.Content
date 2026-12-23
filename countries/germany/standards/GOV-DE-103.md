@@ -1,13 +1,25 @@
-# GOV-DE-103: Future boundaries / Fremtidige grænser
+# GOV-DE-103: Future Boundaries
 
-## Fictional procedure
+Revision: 1.0
+Status: Adopted for the fictional administration
+Review: Maintainer review through a normal pull request
 
-Date every map. Reject a future administrative boundary offered as proof of a present address.
+## Purpose
 
-## Fiktiv procedure
+Administrative boundaries need dates so planned changes are not mistaken for current jurisdiction.
 
-Datér hvert kort. Afvis en fremtidig administrativ grænse som bevis for en nuværende adresse.
+## Requirements
 
-## Cases / Sager
+Attach an effective date and authority to each boundary record. A future boundary MUST NOT be used as evidence of a current address or jurisdiction before it takes effect. Preserve the prior boundary and the transition instrument.
 
-DE-1990-006 · DE-1990-007
+## Verification
+
+The standard is illustrated by DE-1990-006 · DE-1990-007. Content validation resolves these incident references; human review checks that each application remains a fictional administrative lesson and that historical claims remain supported by the incident evidence.
+
+## Satirical implementation note
+
+Date every map; a future line is not a present address.
+
+## Interpretation
+
+This is a fictional records standard. Boundary claims must follow the dates documented in the historical record.

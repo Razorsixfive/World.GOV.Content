@@ -1,13 +1,25 @@
-# GOV-DE-105: Seats and thresholds / Mandater og spærregrænser
+# GOV-DE-105: Seats and Thresholds
 
-## Fictional procedure
+Revision: 1.0
+Status: Adopted for the fictional administration
+Review: Maintainer review through a normal pull request
 
-Keep attendance lists apart from election returns. Reject any calculation of turnout based on occupied chairs.
+## Purpose
 
-## Fiktiv procedure
+Election returns and chamber attendance measure different things and must not be conflated.
 
-Hold fremmødelister adskilt fra valgresultater. Afvis enhver beregning af valgdeltagelse ud fra besatte stole.
+## Requirements
 
-## Cases / Sager
+Keep attendance records separate from election returns. Calculate turnout from the documented electorate and ballots cast, not from occupied seats. State the denominator and the source for every threshold calculation.
 
-DE-1990-010 · DE-1990-011
+## Verification
+
+The standard is illustrated by DE-1990-010 · DE-1990-011. Content validation resolves these incident references; human review checks that each application remains a fictional administrative lesson and that historical claims remain supported by the incident evidence.
+
+## Satirical implementation note
+
+An occupied chair is not a ballot and cannot be recruited as one after the count.
+
+## Interpretation
+
+This is a fictional reporting standard. It does not assert an election outcome beyond the linked historical records.

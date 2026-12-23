@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-106 · Forbundsgrænser og institutionelt ejerskab blev ændret, før det senere kejserrige blev sat i drift."
       }
+    },
+    {
+      "id": "DEV-DE-1867-001",
+      "incidentId": "DE-1867-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Provision federal institutions from the confederation constitution before migrating authority to the later empire.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1867-001 / fiction"
     }
   ],
   "tags": [

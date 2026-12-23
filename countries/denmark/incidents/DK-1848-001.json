@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DK-106 · Kompetencekortet ankom efter første udsendelse."
       }
+    },
+    {
+      "id": "DEV-DK-1848-001",
+      "incidentId": "DK-1848-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Route constitutional and territorial state through separate services before merging jurisdictions.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1848-001 / fiction"
     }
   ],
   "tags": [

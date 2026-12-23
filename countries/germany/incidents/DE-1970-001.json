@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-107 · Grænseforpligtelser blev først varige gennem fortsat diplomatisk og forfatningsmæssig kontinuitet."
       }
+    },
+    {
+      "id": "DEV-DE-1970-001",
+      "incidentId": "DE-1970-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Persist the border commitment through diplomatic maintenance and constitutional continuity, not a one-time merge.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1970-001 / fiction"
     }
   ],
   "tags": [

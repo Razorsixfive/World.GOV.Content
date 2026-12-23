@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DK-108 · Et slagmarksresultat blev registreret som en permanent grænseafgørelse."
       }
+    },
+    {
+      "id": "DEV-DK-1850-001",
+      "incidentId": "DK-1850-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Treat a battlefield result as an event record; require a later treaty to commit a boundary change.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1850-001 / fiction"
     }
   ],
   "tags": [

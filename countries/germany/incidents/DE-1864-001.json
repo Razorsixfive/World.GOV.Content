@@ -49,6 +49,14 @@
       "translations": {
         "da-DK": "GOV-DE-107 · Efterfølgerstatens attribution bestod ikke identitetstjekket."
       }
+    },
+    {
+      "id": "DEV-DE-1864-001",
+      "incidentId": "DE-1864-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Record the duchies under the 1864 settlement's named recipients; do not resolve ownership using later state identifiers.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1864-001 / fiction"
     }
   ],
   "tags": [

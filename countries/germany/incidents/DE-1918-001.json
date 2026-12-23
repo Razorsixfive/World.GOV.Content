@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DE-110 · Den gamle instans stoppede; erstatningsforfatningen var stadig under kompilering."
       }
+    },
+    {
+      "id": "DEV-DE-1918-001",
+      "incidentId": "DE-1918-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Retire the imperial executive endpoint while the successor republic is still establishing its constitutional interfaces.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1918-001 / fiction"
     }
   ],
   "tags": [

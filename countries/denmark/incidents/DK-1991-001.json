@@ -45,6 +45,14 @@
       "translations": {
         "da-DK": "GOV-DK-113 · En tredelt forbindelse bestod integrationstesten på tværs af sundet."
       }
+    },
+    {
+      "id": "DEV-DK-1991-001",
+      "incidentId": "DK-1991-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Treat a shared bridge as a multi-owner service with construction, operations and financing interfaces.",
+      "provenance": "World.GOV.Content 2.0.0 / DK-1991-001 / fiction"
     }
   ],
   "tags": [

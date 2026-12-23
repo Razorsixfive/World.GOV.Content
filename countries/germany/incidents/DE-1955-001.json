@@ -48,6 +48,14 @@
       "translations": {
         "da-DK": "GOV-DE-108 · Mindretalsrettigheder blev gjort tydelige i grænsens forvaltningsgrænseflade."
       }
+    },
+    {
+      "id": "DEV-DE-1955-001",
+      "incidentId": "DE-1955-001",
+      "kind": "developer",
+      "form": "metaphor",
+      "text": "Make minority protections part of the border-region service contract and preserve them across jurisdiction changes.",
+      "provenance": "World.GOV.Content 2.0.0 / DE-1955-001 / fiction"
     }
   ],
   "tags": [
